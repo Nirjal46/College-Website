@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Academic and Education</title>
+    <link rel="stylesheet" href="acemedic.css" />
+    <style>
+        .aboutcollege{
+            border-bottom: 2px solid #a6d5ff;
+        }
+
+        .events-section {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .events-container {
+            position: relative;
+        }
+
+        .events-scroll {
+            display: flex;
+            gap: 30px;
+            overflow-x: auto;
+            scroll-behavior: smooth;
+            padding: 20px 0;
+            scrollbar-width: none;
+            -ms-overflow-style: none;
+        }
+
+        .events-scroll::-webkit-scrollbar {
+            display: none;
+        }
+
+        .event-card {
+            min-width: 350px;
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .event-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .event-image {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            background: #ddd;
+        }
+
+        .event-content {
+            padding: 25px;
+        }
+
+        .event-date {
+            color: #dc3545;
+            font-size: 0.9rem;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .event-date::before {
+            content: "📅";
+            font-size: 14px;
+        }
+
+        .event-title {
+            font-size: 1.3rem;
+            color: #333;
+            font-weight: 600;
+        }
+
+        .nav-arrows {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: white;
+            border: none;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+            cursor: pointer;
+            font-size: 20px;
+            color: #333;
+            transition: all 0.3s ease;
+            z-index: 2;
+        }
+
+        .nav-arrows:hover {
+            background: #f8f9fa;
+            transform: translateY(-50%) scale(1.1);
+        }
+
+        .prev-btn {
+            left: -25px;
+        }
+
+        .next-btn {
+            right: -25px;
+        }
+
+        .dots-container {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 30px;
+        }
+
+        .dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: #ccc;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .dot.active {
+            background: #dc3545;
+            transform: scale(1.2);
+        }
+
+        @media (max-width: 768px) {
+            .event-card {
+                min-width: 280px;
+            }
+            
+            .nav-arrows {
+                display: none;
+            }
+            
+            .section-title {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Fixed Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo" style="margin-left: -35vh;">Academic and Education</div>
+            <ul class="nav-menu">
+
+            <div class="nav-itm"><li class="nav-item"><a href="acedemic.html">Home</a></li></div>
+
+            <div class="nav-itm">
+            <a href="#" style="text-decoration: none; color: white;">About Us ▼</a>
+            <div class="dropdown">
+                <a href="aboutcollege.html">About College</a> <br>
+                <a href="university.html">About University</a> <br>
+            </div>
+        </div>
+
+        <div class="nav-itm">
+            <a href="#" style="text-decoration: none; color: white;">Admission ▼</a>
+            <div class="dropdown">
+                <a href="admission.html">Admission Form</a> <br>
+                <a href="scholarship.html">Admission Scholarship</a> <br>
+            </div>
+        </div>
+
+                <div class="nav-itm"><li class="nav-item"><a href="#courses">Courses</a></li></div>
+                <div class="nav-itm"><li class="nav-item"><a href="contact_us.html">Contact Us</a></li></div>
+                <div class="nav-itm"><li class="nav-item"><a href="admission.html">Apply Now</a></li></div>
+            </ul> 
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="graduation-icon">🎓</div>
+        <h1>VERTEX</h1>
+        <h2>COLLEGE</h2>
+        <p>
+            Empowering students through education, collaboration, and academic
+            excellence. Join our community of learners and leaders.
+        </p>
+        <a href="#courses" class="cta-button">Explore Now</a>
+    </section>
+
+    <!-- Main Section Starts -->
+    <section>
+            <div class="contact-form">
+                <h2 class="form-title">Start Your <span class="career">Career</span> With Us</h2>
+                <form>
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <input type="text" class="form-input" placeholder="Full Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" class="form-input" placeholder="Email" required>
+                        </div>
+                    </div>
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <select class="form-select" required>
+                                <option value="computer_science">Computer Science</option>
+                                <option value="business_administration">Business Administration</option>
+                                <option value="engineering">Engineering</option>
+                                <option value="medical_science">Medical Science</option>
+                                <option value="arts">Arts</option>
+                                <option value="psychology">Psychology</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" class="form-input" placeholder="Contact Number" required>
+                        </div>
+                    </div>
+                    <button type="submit" class="submit-btn">Submit</button>
+                </form>
+            </div>
+        </div>
+    </section>
+    
+    <section>
+        <div class="aboutcollege">
+            <h1 style="width: 40%; margin-top: 120px; margin-left: 18px; font-size: 30px;">ABOUT <span style="color: rgb(179, 47, 47);;">VERTEX COLLEGE</span></h1>
+            <div class="img" style="margin-left: 90px; margin-top: 25px;"><img src="logo.jpg" alt="Logo" height="200px" width="200px"></div>
+            <h2 style="width: 50%;margin-left: 550px; margin-top: -255px;">Best College in Kathmandu, Nepal</h2>
+            <p style="width: 57%; margin-left: 550px; margin-top: 15px; font-size: 19.9px; text-align: justify;"><span style="color: rgb(179, 47, 47);">Vertex</span>, located in Tinkune, Kathmandu, provides modern facilities, emphasizing a conducive learning environment. In 2013, the college partnered with the Southern Cross University(SCU), offering world-class tech and business education in Nepal. This collaboration ensures international exposure and prepares students for dynamic and competitive industries in IT, Medical Science, Business, Arts, Psychology, Engineering. Vertex College facilitates tech learning through partnership with Code Himalaya, Himalayan Builders & Engineers Pvt. Ltd. (HBE), Bir Hospital, Gives the opportunities for our students to seek a internship in such places aswell as provides opportunits to get industrial knowledge.</p>
+            <h4 style="margin-left: 550px; margin-top: 15px; margin-bottom: 140px;"><a style="color: rgb(179, 47, 47);"href ="aboutcollege.html">More About Us</a></h4>
+        </div>
+    </section>
+
+    <section class="section3">
+        <h1 style="font-size: 40px;">Why Vertex College?</h1>
+    <div class="cardss">
+    <div class="card1">
+        <h3>💡<br>Run By Industries</h3> 
+        <p><br><br>
+            Vertex, the first College, operated by a industries like- Code Himalaya, Himalayan Builders & Engineers Pvt. Ltd. (HBE), Bir Hospital, helps in tailoring curriculum, innovation, networking opportunities, and brand enhancement.
+        </p>
+    </div>
+    <div class="card2">
+        <h3>🌐<br> Practical Tech Learning Sessions and Job Placement</h3>
+        <p><br>The students are provided with 25+ noncredit courses to fill the gap between academia and corporate industry provided by industry experts.</p>
+    </div>
+    <div class="card3">
+        <h3>🏢<br> Unlocking Entrepreneurship Potential with Seed Funding</h3>
+        <p><br><br>
+            The college provides sufficient seed funding for students who want to follow the path of entrepreneurship and foster business.
+        </p>
+    </div>
+    <div class="card4">
+        <h3>📝<br> Dual Curriculum</h3>
+        <p><br><br>
+            In order to fill the gap between academia and industry, we have introduced, dual learning curriculum to make students competent and skillful.</p>
+    </div>
+    </div>
+
+    <div class="block">
+        <div class="block1">
+        <h1 style="margin-left: 105px; margin-top: 40px; font-size: 50px;">12</h1>
+        <h4 style="margin-left: 60px; margin-top: 15px;">Years of excellence</h4>
+        </div>
+
+        <div class="block2">
+            <h1 style="margin-top: 40px; font-size: 50px;">180,000+</h1>
+            <h4 style="margin-left: 35px; margin-top: 15px;">University Alumni</h4>
+        </div>
+
+        <div class="block3">
+            <h1 style="margin-top: 40px; font-size: 50px;">2500+</h1>
+            <h4 style="margin-top: 15px;">Current Students</h4>
+        </div>
+
+        <div class="block4">
+            <h1 style="margin-top: 40px; font-size: 50px;">91%</h1>
+            <h4 style= "margin-left: -35px; margin-top: 15px;">Employee Graduates</h4>
+        </div>
+    </div>
+    </section>
+
+    <section class="section4">
+        <div>
+            <h1 style="color: rgb(179, 47, 47); font-size: 50px;">Industry Embedded Curriculum</h1>
+        <div class="h3"><h3 style="margin-left: 7.9%; margin-top: 15px;">Three Key Pillars in developing industry embedded curriculum</h3></div>
+        </div>
+
+        <div class="both">
+        <div class="industry">
+            <div class="pedagogy">
+                <p><img src="learning_logo.png" alt="Learning logo"></p>
+                <h3>Learning Pedagogy</h3>
+                <p>
+                    Academic classes for four days a week, where they receive theoretical instruction amd engage in discussions related to the curriculum. additionally, there are two days dedicated to practical classes, allowing students to apply their knowledge in hands-on learning experience
+                </p>
+            </div>
+
+            <div class="industry">
+            <div class="development">
+                <p><img src="learning_logo.png" alt="Learning logo"></p>
+                <h3>Leadership Development</h3>
+                <p>
+                    Through leadership development inititives, students can hone their leadership qualities, communication skills, and decision-making abilities, preparing them for future leadership roles in their careers. Furthermore, capacity building activities focus on enhancing students capabilities and competencies, equiping them with the necessary skills to excel in their chosen fields
+                </p>
+            </div>
+            </div>
+    </section>
+
+    <!-- Scholarship Section -->
+    <section id="scholarship-section">
+        <div class="container">
+            <div class="scholarship-content">
+                <div class="scholarship-text">
+                    <h2>🎓 Scholarship program</h2>
+                    <p class="scholarship-desc">We encourage hardworking and deserving students to apply for our scholarship program. This opportunity is designed to support your academic journey and help you achieve your goals</p>
+                </div>
+                <a href="scholarship.html" class="scholarship-btn">APPLY NOW →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About University -->
+    <section id="university_partner">
+        <div class="image"><img src="scu-university.avif" alt="University" height="500vh" width="700vh"></div>
+        <div class="uni-all">
+                <div class="partner"><p><span style="color: red;">University</span> Partner</p>
+                <p style="margin-left: 16.5vh; margin-top: 5vh;"><img src="uni-logo.png" alt="University Logo"></p></div>
+                <div class="apu"><p>About SCU</p></div>
+                <div class="paragraph"><p> Southern Cross University (SCU) is a modern, innovative institution located in Australia, with campuses in Lismore, Gold Coast, Coffs Harbour, and also in many other countries. The university is known for its strong emphasis on research, industry connections, and student-focused learning. SCU offers a wide range of undergraduate and postgraduate programs in fields such as business, health sciences, information technology, education, and environmental science. With a supportive and diverse community, the university attracts students from across Australia and around the world. Southern Cross University is also recognized for its practical, hands-on approach to education, preparing graduates with the skills needed for real-world careers. The scenic campus locations, combined with a focus on innovation and global engagement, make SCU an excellent choice for students seeking quality education. <br><br><span style="font-weight: bold; font-size: 18px;"><a href="university.html">About University</a></span></p></div></div>
+            </section>
+
+    <!-- Find your dream course -->
+    <div class="dream_course">
+        <h1>Find Your <span style="color: rgb(203, 37, 37);">Dream</span> Course</h1>
+        <p style="margin-top: 13px; font-size: 18px; margin-left: -0px;">Discover a path where your personal success and the ability to contribute positively to the world, are aligned ambitions. Whatever your passion, there is a course to suit you and a study mode to suit your lifestyle.Here, you’ll unlock new skills, explore endless possibilities, and take the first step toward shaping the future you’ve always imagined. 
+        </p>
+        <div class="course_list" style="margin-left: 4px; font-size: 20px;">
+            <ul style="list-style: none; margin-top: 35px;">
+                <li style="margin-top: 10px;"><span style="margin-right: 22px; background-color: rgb(221, 255, 1);">></span>Computer Science</li>
+                <li style="margin-top: 3vh;"><span style="margin-right: 22px; background-color: rgb(221, 255, 1);">></span>Business Administration</li>
+                <li style="margin-top: 3vh;"><span style="margin-right: 22px; background-color: rgb(221, 255, 1);">></span>Engineering</li>
+                <li style="margin-top: 3vh;"><span style="margin-right: 22px; background-color: rgb(221, 255, 1);">></span>Medical Science</li>
+                <li style="margin-top: 3vh;"><span style="margin-right: 22px; background-color: rgb(221, 255, 1);">></span>Arts</li>
+                <li style="margin-top: 3vh;"><span style="margin-right: 22px; background-color: rgb(221, 255, 1);">></span>Psychology</li>
+            </ul>
+        </div>
+    </div>
+    <div class="dream_course_img" style="margin-top: -429.9px; margin-left: 140px;">
+        <img src="dream_course.jpg" alt="Dream Course" height="450vh" width="499">
+    </div>
+
+    
+    <!-- Section for courses-->
+    <section class="section" id="courses">       
+        <h2>Our Courses</h2>         
+        <p>
+            Discover a wide range of academic courses designed to enhance your
+            learning experience and professional development.
+        </p>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3><a style="color: inherit; text-decoration: none;" href="computer_science.html">Computer Science</a></h3>
+                <p>
+                    Learn programming, algorithms, and software development with
+                    hands-on projects and expert guidance.
+                </p>
+            </div>
+
+
+            <div class="card">
+                <h3><a style="color: inherit; text-decoration: none;" href="business_administration.html">Business Administration</a></h3>
+                <p>
+                    Develop leadership skills and business acumen through comprehensive
+                    coursework and real-world applications.
+                </p>
+            </div>
+
+
+            <div class="card">
+                <h3><a style="color: inherit; text-decoration: none;" href="engineering.html">Engineering</a></h3>
+                <p>
+                    Explore various engineering disciplines with practical labs and
+                    innovative problem-solving approaches.
+                </p>
+            </div>
+
+
+
+            <div class="card">
+                <h3><a style="color: inherit; text-decoration: none;" href="medical_science.html">Medical Science</a></h3>
+                <p>
+                    Study human health, disease prevention, and cutting-edge treatments
+                    with expert mentors and hands-on practice.
+                </p>
+            </div>
+
+
+                        <div class="card">
+                <h3><a style="color: inherit; text-decoration: none;" href="arts.html">Arts</a></h3>
+                <p>
+                    Explore fine arts, digital design, and cultural expression through
+                    immersive studios and expert guidance.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3><a style="color: inherit; text-decoration: none;" href="psychology.html">Psychology</a></h3>
+                <p>
+                    Transform lives by learning psychology’s secrets to heal, understand, and
+                    innovate in human behavior.
+                </p>
+            </div>
+
+
+        </div>
+    </section>
+
+    <!-- Research Section -->
+        <div class="research">
+            <h1>Better <span style="color: rgb(203, 37, 37);">Research</span> For Tomorrow</h1>
+            <p style="margin-top: 12px; font-size: 16px; margin-left: 5px;">Our college offers state-of-the-art research facilities that encourage innovation and academic excellence. With modern laboratories, advanced equipment, and access to digital resources, students and faculty can explore new ideas and contribute to meaningful discoveries. The research environment promotes collaboration between departments and industry experts, ensuring practical applications of knowledge. Our facilities stand out because of cutting-edge technology, experienced mentors, well-structured research programs, and strong industry partnerships, making it an ideal place for aspiring researchers.</p>
+
+            <div class="research_list">
+                <ul>
+                    <li style="margin-top: 18px;"><span style="font-weight: bold;">Modern Laboratories</span><span>–> Equipped with advanced tools, software, and instruments to support cutting-edge research.</span></li>
+                    <li style="margin-top: 4vh;"><span style="font-weight: bold;">Expert Faculty & Mentorship</span><span>–> Guidance from experienced professors and researchers with strong academic and industry backgrounds.</span></li>
+                    <li style="margin-top: 4vh;"><span style="font-weight: bold;">Industry Collaboration</span><span>–> Partnerships with industries and research organizations for practical exposure and real-world projects.</span></li>
+                    <li style="margin-top: 4vh;"><span style="font-weight: bold;">Funding & Scholarships</span><span>–> Financial support and grants available for innovative student and faculty research projects.</span></li>
+                    <li style="margin-top: 4vh;"><span style="font-weight: bold;">Access to Digital Resources</span><span>–> Subscription to top research databases, journals, and libraries.</span></li>
+                    <li style="margin-top: 4vh;"><span style="font-weight: bold;">Innovation & Startup Support</span><span>–> Dedicated research centers and incubation hubs to transform research into innovations.</span></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="research_img" style="margin-top: -580px; margin-left: 46px;">
+            <img src="research.webp" alt="Research Image" height="588vh" width="650">
+        </div>
+
+    <!-- Section for events-->
+    <section style="margin-top: 18vh;" class="section" id="events">
+        <h2>Events at <span style="color: rgb(179, 47, 47);;">Vertex</span></h2>
+        <p style="margin-left: 28vh;">
+            Stay connected with our vibrant community through workshops, seminars,
+            and networking events.
+        </p>
+
+        <div class="events-section">
+        
+        <div class="events-container">
+            <button class="nav-arrows prev-btn" onclick="scrollEvents('left')">‹</button>
+            <button class="nav-arrows next-btn" onclick="scrollEvents('right')">›</button>
+            
+            <div class="events-scroll" id="eventsScroll">
+                <div class="event-card">
+                    <img src="sports.webp" alt="Sports Week" class="event-image">
+                    <div class="event-content">
+                        <div class="event-date">2025-05-01</div>
+                        <h3 class="event-title">Sports week</h3>
+                    </div>
+                </div>
+
+                <div class="event-card">
+                    <img src="podcast.webp" alt="AI Podcast" class="event-image">
+                    <div class="event-content">
+                        <div class="event-date">2025-03-27</div>
+                        <h3 class="event-title">Live Podcast Session on AI</h3>
+                    </div>
+                </div>
+
+                <div class="event-card">
+                    <img src="hult_price.webp" alt="Hult Prize" class="event-image">
+                    <div class="event-content">
+                        <div class="event-date">2025-02-01</div>
+                        <h3 class="event-title">The Hult Prize</h3>
+                    </div>
+                </div>
+
+                <div class="event-card">
+                    <img src="tech_workshop.webp" alt="Tech Workshop" class="event-image">
+                    <div class="event-content">
+                        <div class="event-date">2025-02-15</div>
+                        <h3 class="event-title">Tech Workshop</h3>
+                    </div>
+                </div>
+
+                <div class="event-card">
+                    <img src="international-womens-day.webp" alt="International Women Day" class="event-image">
+                    <div class="event-content">
+                        <div class="event-date">2024-03-08</div>
+                        <h3 class="event-title">International Women Day</h3>
+                    </div>
+                </div>
+
+                <div class="event-card">
+                    <img src="Dashain.webp" alt="Dashain" class="event-image">
+                    <div class="event-content">
+                        <div class="event-date">2024-10-17</div>
+                        <h3 class="event-title">Dashain Festival</h3>
+                    </div>
+                </div>
+
+                <div class="event-card">
+                    <img src="hackathone.webp" alt="Hackathon" class="event-image">
+                    <div class="event-content">
+                        <div class="event-date">2025-05-11</div>
+                        <h3 class="event-title">Hackathon 2025</h3>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="dots-container" id="dotsContainer">
+                <div class="dot active" onclick="scrollToSlide(0)"></div>
+                <div class="dot" onclick="scrollToSlide(1)"></div>
+                <div class="dot" onclick="scrollToSlide(2)"></div>
+                <div class="dot" onclick="scrollToSlide(3)"></div>
+                <div class="dot" onclick="scrollToSlide(4)"></div>
+                <div class="dot" onclick="scrollToSlide(5)"></div>
+                <div class="dot" onclick="scrollToSlide(6)"></div>
+            </div> 
+        </div>
+    </div>
+    </section>
+
+    <!-- Top Accreditation Section -->
+    <section class="x1">
+    <div class="footer-top">
+        <h2>Our Accreditation & Partner</h2>
+        <div class="all1">
+        <div style="margin-left: 2.5vh;"   class="r">Recognized By</div>
+        <div class="a">Approved By</div>
+        <div class="i">In Academic Collaboration</div>
+        </div>
+        <div class="a-img">
+            <div class="l"><img src="logo.jpg" alt="College Logo"></div>
+            <div class="l1"><img src="logo1.png" alt="Recognised By"></div>
+            <div class="l2"><img src="logo2.png" alt="Approved By"></div>
+            <div class="l3"><img src="uni-logo.png" alt="In Academic Collaboration"></div>
+        </div>
+    </div>
+    </section>
+
+    <!-- Footer Main -->
+    <section>
+    <div class="footer-main">
+        <div class="footer-col">
+            <h3>Main Navigation</h3>
+            <ul>
+                <li><a href="acedemic.html">Home</a></li>
+                <li><a href="aboutcollege.html">About College</a></li>
+                <li><a href="#courses">Courses</a></li>
+                <li><a href="#events">Notice & Event</a></li>
+                <li><a href="contact_us.html">Contact</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h3>Admission For</h3>
+            <ul>
+                <li><a href="admission.html">How To Apply</a></li>
+                <li><a href="#">Dates & Deadlines</a></li>
+                <li><a href="#">Students Activities</a></li>
+                <li><a href="#">Support & Guidance</a></li>
+                <li><a href="#">Schedule A Tour</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="admission.html">Apply Now</a></li>
+                <li><a href="#">Blog</a></li>
+                <li><a href="#">Teachers</a></li>
+                <li><a href="#">Alumni Club</a></li>
+                <li><a href="#">Career</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h3>Contact</h3>
+            <p>Tinkune, Kathmandu<br>
+            info@vertex.edu.np<br>
+            <strong>01-5919840, 9805560245</strong></p>
+            <div class="social-icons">
+                <a href="#">🔗</a>
+                <a href="#">📘</a>
+                <a href="#">📸</a>
+                <a href="#">▶️</a>
+            </div>
+        </div>
+
+        <div class="footer-col map">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d499.972216157001!2d85.3477923790162!3d27.68677276845951!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39eb198c45e4b4df%3A0x4e4e2d74eb2cba3c!2sM8PX%2BQ4H%2C%20Kathmandu%2044600!5e0!3m2!1sen!2snp!4v1755667614408!5m2!1sen!2snp" width="400" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+        </div>
+    </div>
+
+    <!-- Bottom Bar -->
+    <div class="footer-bottom">
+        © 2013 Vertex All rights reserved 
+        <br>
+        <a href="privacy_policy.html">Privacy Policy</a> | <a href="copyright.html">Copyright Statement</a>
+    </div>
+</footer>
+    </section>
+
+    <script src="acemedic.js"></script>
+    <script>
+        const eventsScroll = document.getElementById('eventsScroll');
+        const dots = document.querySelectorAll('.dot');
+        
+        function scrollEvents(direction) {
+            const scrollAmount = 380; // Card width + gap
+            if (direction === 'left') {
+                eventsScroll.scrollLeft -= scrollAmount;
+            } else {
+                eventsScroll.scrollLeft += scrollAmount;
+            }
+            updateDots();
+        }
+        
+        function scrollToSlide(index) {
+            const scrollAmount = 380; // Card width + gap
+            eventsScroll.scrollLeft = index * scrollAmount;
+            updateDots();
+        }
+        
+        function updateDots() {
+            const scrollLeft = eventsScroll.scrollLeft;
+            const cardWidth = 380;
+            const activeIndex = Math.round(scrollLeft / cardWidth);
+            
+            dots.forEach((dot, index) => {
+                dot.classList.toggle('active', index === activeIndex);
+            });
+        }
+        
+        // Update dots on scroll
+        eventsScroll.addEventListener('scroll', updateDots);
+        
+        // Auto-scroll functionality (optional)
+        let autoScrollInterval;
+        
+        function startAutoScroll() {
+            autoScrollInterval = setInterval(() => {
+                const maxScroll = eventsScroll.scrollWidth - eventsScroll.clientWidth;
+                if (eventsScroll.scrollLeft >= maxScroll) {
+                    eventsScroll.scrollLeft = 0;
+                } else {
+                    scrollEvents('right');
+                }
+            }, 4000);
+        }
+        
+        function stopAutoScroll() {
+            clearInterval(autoScrollInterval);
+        }
+        
+        // Start auto-scroll on page load
+        startAutoScroll();
+        
+        // Stop auto-scroll on user interaction
+        eventsScroll.addEventListener('mouseenter', stopAutoScroll);
+        eventsScroll.addEventListener('mouseleave', startAutoScroll);
+        
+        // Touch/swipe support for mobile
+        let startX;
+        eventsScroll.addEventListener('touchstart', (e) => {
+            startX = e.touches[0].clientX;
+        });
+        
+        eventsScroll.addEventListener('touchend', (e) => {
+            const endX = e.changedTouches[0].clientX;
+            const diff = startX - endX;
+            
+            if (Math.abs(diff) > 50) {
+                if (diff > 0) {
+                    scrollEvents('right');
+                } else {
+                    scrollEvents('left');
+                }
+            }
+        });
+    </script>
+</body>
+</html>

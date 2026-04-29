@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Vertex College</title>
+    <style>
+        * {
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 2100px;
+            margin: 0 auto;
+            padding-top: 80px;
+        }
+
+        body {
+            content: "";
+            background-size: cover;
+            background-attachment: fixed;
+        }
+
+        #img{
+            padding: 0px;
+            margin-top: -85px;
+            margin-left: -8px;
+            margin-right: 0px;
+        }
+
+        #college{
+            display: inline-block;
+            background-color: rgb(166, 9, 9);
+            color: aliceblue;
+            margin-top: -45px;
+            margin-left: 43px;
+            padding: 5px;
+            border:10px solid white;
+        }
+
+        #img2{
+            margin-top: 33px;
+        }
+
+        .paragraph{
+            width: 45%;
+            margin-left: 799px;
+            margin-top: -412px;
+            text-align: justify;
+        }
+
+        .section1{
+            margin-top: 70px;
+            margin-left: 28px;
+        }
+
+        .section2{
+            margin-top: 150px;
+            margin-bottom: 110px;
+        }
+
+        #content{
+            width: 48%;
+            margin-left: 750px;
+            margin-top: -550px;
+        }
+
+        .section3{
+            font-family: Arial, sans-serif;
+            /* margin-top: 150px; */
+            background-color: rgba(178, 194, 207, 0.2); 
+            margin: auto;
+            padding: 40px;
+            min-height: 230px;
+        }
+
+        .cards {
+            margin-top: 500px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+            color: white;
+            
+        }
+
+        .card1{
+            max-width: 290px;
+            border-radius: 20px;
+            min-height: 425px;
+            background-color: rgb(182, 17, 17);
+        }
+
+        .card2{
+            max-width: 290px;
+            border-radius: 20px;
+            min-height: 425px;
+            background-color: rgb(182, 17, 17);
+        }
+
+        .card3{
+            max-width: 290px;
+            border-radius: 20px;
+            min-height: 425px;
+            background-color: rgb(182, 17, 17);
+        }
+
+        .card4{
+            max-width: 290px;
+            border-radius: 20px;
+            min-height: 425px;
+            background-color: rgb(182, 17, 17);
+        }
+
+        .cards h3{
+            font-size: 22px;
+        }
+
+        .cards p{
+            font-size: 17px;
+        }
+
+        .card1 h3, p{
+            margin-left: 20px;
+            margin-right: 20px;
+        }
+
+        .card2 h3, p{
+            margin-left: 20px;
+            margin-right: 20px;
+        }
+
+        .card3 h3, p{
+            margin-left: 20px;
+            margin-right: 20px;
+        }
+
+        .card4 h3, p{
+            margin-left: 20px;
+            margin-right: 20px;
+        }
+
+        .all{
+            padding-top: 80px;
+        }
+
+        /* Fixed Navigation Bar */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background-color: rgb(179, 47, 47);
+            padding: 15px 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0px 20px;
+            margin-right: -1vh;
+        }
+
+        .logo {
+            color: white;
+            font-size: 18px;
+            font-weight: bold;
+            text-transform: uppercase;
+            margin-left: -15vh;
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+
+        .nav-item a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            padding: 10px 15px; 
+            border-radius: 5px;
+            transition: all 0.3s ease;
+        }
+
+        .nav-item a:hover {
+            background-color: rgba(255, 255, 255, 0.2);
+            transform: translateY(-2px);
+        }
+
+    /* Dropdown Content */
+    .nav-itm {
+        position: relative;
+        padding: 11px;
+    }
+
+    .nav-itm:hover .dropdown {
+        display: block;
+    }
+
+    .dropdown {
+        display: none;
+        position: absolute;
+        top: 40px;
+        left: 0;
+        background: rgba(179, 22, 22, 0.84);
+        box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+        border-radius: 4px;
+        text-decoration: none;
+    }
+
+    .dropdown a {
+        display: block;
+        padding: 15px 20px;
+        white-space: nowrap;
+        color: white;
+        text-decoration: none;
+    }
+
+    .dropdown a:hover {
+        background-color: #948181dd;
+        color: white;
+    }
+
+    /* Footer Main */
+    .footer-main {
+        display: flex;
+        justify-content: space-around;
+        flex-wrap: wrap;
+        padding: 30px 10px;
+        background-color: #fff;
+        border-top: 1px solid #ccc;
+    }
+
+    .footer-col {
+        flex: 1;
+        min-width: 200px;
+        margin: 10px;
+    }
+
+    .footer-col h3 {
+        margin-bottom: 10px;
+        font-size: 16px;
+    }
+
+    .footer-col ul {
+        list-style: none;
+        padding: 0;
+    }
+
+    .footer-col ul li {
+        margin-bottom: 8px;
+    }
+
+    .footer-col ul li a {
+        color: black;
+        text-decoration: none;
+    }
+
+    .footer-col ul li a:hover {
+        text-decoration: underline;
+    }
+
+    .social-icons a {
+        display: inline-block;
+        margin: 5px;
+        color: black;
+        font-size: 20px;
+        text-decoration: none;
+    } 
+
+    .map iframe {
+        width: 100%;
+        height: 200px;
+        border: 0;
+    } 
+
+    .footer-bottom {
+        background-color: #c42021;
+        color: white;
+        text-align: center;
+        padding: 15px 10px;
+        font-size: 14px;
+    }
+
+    .footer-bottom a {
+        color: white;
+        margin: 0 10px;
+        text-decoration: none;
+    }
+
+    .footer-bottom a:hover {
+        text-decoration: underline;
+    }
+    </style>
+</head>
+<body>
+    <!-- Fixed Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo" style="margin-left: -35vh;">Academic and Education</div>
+            <ul class="nav-menu">
+
+            <div class="nav-itm"><li class="nav-item"><a href="acedemic.html">Home</a></li></div>
+
+            <div class="nav-itm">
+            <a href="#" style="text-decoration: none; color: white;">About Us ▼</a>
+            <div class="dropdown">
+                <a href="aboutcollege.html">About College</a> <br>
+                <a href="university.html">About University</a> <br>
+            </div>
+        </div>
+
+        <div class="nav-itm">
+            <a href="#" style="text-decoration: none; color: white;">Admission ▼</a>
+            <div class="dropdown">
+                <a href="admission.html">Admission Form</a> <br>
+                <a href="scholarship.html">Admission Scholarship</a> <br>
+            </div>
+        </div>
+
+                <div class="nav-itm"><li class="nav-item"><a href="computer_science.html">Courses</a></li></div>
+                <div class="nav-itm"><li class="nav-item"><a href="contact_us.html">Contact Us</a></li></div>
+                <div class="nav-itm"><li class="nav-item"><a href="admission.html">Apply Now</a></li></div>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="all">
+    <div id="img">
+        <img src="aboutcollege.jpg" alt="College Image" width="1513vh" height="465vh"> 
+    </div>
+    <section>
+    <div id="college"><h1>About College</h1></div>
+    <div id="img2"><img src="college_edited1.jpg" alt="College" height="400px"></a></div>
+    <div class="paragraph">
+        <h1 style="color: maroon; font-size: 32px;">VERTEX COLLEGE</h1>
+        <p style="font-size: 19.98px; font-family: Arial, sans-serif;;">Vertex, located in Tinkune, Kathmandu, provides modern facilities, emphasizing a conducive learning environment. In 2013, the college partnered with the Southern Cross University(SCU), offering world-class tech and business education in Nepal. This collaboration ensures international exposure and prepares students for dynamic and competitive industries in IT, Medical Science, Engineering, Arts, Psychology and Business. Vertex College facilitates tech learning through partnership with Code Himalaya, Himalayan Builders & Engineers Pvt. Ltd. (HBE), Bir Hospital, Gives the opportunities for our students to seek a internship in such places aswell as provides opportunits to get industrial knowledge.</p>
+
+        <div class="ul" style="list-style: none; font-size: 19.98px; font-family: Arial, sans-serif; margin-top: 2vh;">
+            <uo>
+                <li>✔️ Excellent Academic Programs</li>
+                <li>✔️ Experienced and Dedicated Faculty Members</li>
+                <li>✔️ Prepare Students For Their Future Careers</li>
+                <li>✔️ Transformative Experience For Your Personal Growth</li>
+            </ol>
+        </div>
+    </div>
+</section>
+
+<section class="section1">
+    <h1 style="font-size: 29px; margin-left: 18px;"><strong>Practical Learning Management</strong></h1>
+    <p style="font-size: 19.98px; margin-top: 30px; font-family: Arial, sans-serif; max-width: 95%; text-align: justify;">
+        Everything we do at Vertex College is centered on industry alignment. You’ll gain invaluable hands-on experience, emerging as a graduate ready for employment with a competitive edge, bolstering your ability to secure your dream job. Vertex College is overseen by Code Himalaya, Himalayan Builders & Engineers Pvt. Ltd. (HBE), Bir Hospital, a leading industries in Nepal. Code Himalaya and Himalayan Builders & Engineers Pvt. Ltd. (HBE) has taken on the task of spearheading tech education at Vertex College. A team of seasoned IT professionals and Engineers, skilled to develop sophisticated software solutions, is dedicated to delivering non-credit courses tailored to meet industry demands.
+    </p>
+</section>
+
+<section class="section2">
+    <img src="aboutcollege1.png" alt="About College" height="550px">
+    <div id="content">
+    <h1 style="font-size: 40px;"><strong>The place where you can<br> <span style="color: rgb(186, 23, 23);">thrive</span> and <span style="color: rgb(183, 23, 23);">excel</span></strong></h1>
+    <p style="font-family: Arial, sans-serif; font-size: 15px; margin-top: 25px;">Vertex encapsulates an environment conducive to personal growth, success, and accomplishment.</p>
+    <h1 style="font-size: 32px; margin-top: 35px;"><strong>🎯 Our Mission</strong></h1>
+    <p style="font-family: Arial, sans-serif; font-size: 15px; margin-top: 20px;">To Provide a transformative educational experience that prepares students to excel in their chosen fields and contribute to society. The college is dedicated to fostering a dynamic learning environment that promotes intellectual growth, critical thinking, and practical skills development.</p>
+    <h1 style="font-size: 32px; margin-top: 35px;"><strong>💡 Our Vision</strong></h1>
+    <p style="font-family: Arial, sans-serif; font-size: 15px; margin-top: 20px; margin-bottom: 30vh;">Committed to creating a global reputation as a leading institution for higher education. College aspires to go beyond conventional education, offering innovative and cutting-edge programs that incorporate the latest advancements in technology and industry practices.</p></div>
+</section>
+
+<section class="section3">
+    <h1 style="font-size: 40px;">Vertex Highlights</h1>
+    <div class="cards">
+    <div class="card1">
+        <h3>🎓<br>Excellent Academic Program</h3> 
+        <p>
+            Our college offers a wide range of excellent academic programs that are designed to provide students with the knowledge and skills necessary for success in their chosen fields.
+        </p>
+    </div>
+    <div class="card2">
+        <h3>🎖️<br> Experienced and Dedicated Faculty</h3>
+        <p>Our college is proud to have a team of experienced and dedicated faculty members who are experts in their respective fields. They bring a wealth of knowledge and industry experience to the classroom.</p>
+    </div>
+    <div class="card3">
+        <h3>🏢<br> State-of-the-Art Facilities</h3>
+        <p>
+            The state-of-the-art infrastructure sets new benchmarks with cutting-edge facilities, advanced technology integration, and modernized architecture. It boasts high-tech systems, seamless connectivity, and energy-efficient solutions. With smart infrastructure, digitalized operations, and scalable solutions, it ensures optimal resource utilization and exceptional construction standards.
+        </p>
+    </div>
+    <div class="card4">
+        <h3>💡<br> Vibrant Campus Life</h3>
+        <p>
+            At our college, we believe that a well-rounded education goes beyond academics. We offer a vibrant campus life with numerous clubs, organizations, and extracurricular activities that cater to diverse interests.
+        </p>
+    </div>
+    </div>
+</section>
+</div>
+
+    <!-- Footer Main -->
+    <section>
+    <div class="footer-main">
+        <div class="footer-col">
+            <h3>Main Navigation</h3>
+            <ul>
+                <li><a href="acedemic.html">Home</a></li>
+                <li><a href="aboutcollege.html">About College</a></li>
+                <li><a href="computer_science.html">Courses</a></li>
+                <li><a href="#">Notice & Event</a></li>
+                <li><a href="contact_us.html">Contact</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h3>Admission For</h3>
+            <ul>
+                <li><a href="admission.html">How To Apply</a></li>
+                <li><a href="#">Dates & Deadlines</a></li>
+                <li><a href="#">Students Activities</a></li>
+                <li><a href="#">Support & Guidance</a></li>
+                <li><a href="#">Schedule A Tour</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="admission.html">Apply Now</a></li>
+                <li><a href="#">Blog</a></li>
+                <li><a href="#">Teachers</a></li>
+                <li><a href="#">Alumni Club</a></li>
+                <li><a href="#">Career</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h3>Contact</h3>
+            <p>Tinkune, Kathmandu<br>
+            info@vertex.edu.np<br>
+            <strong>01-5919840, 9805560245</strong></p>
+            <div class="social-icons">
+                <a href="#">🔗</a>
+                <a href="#">📘</a>
+                <a href="#">📸</a>
+                <a href="#">▶️</a>
+            </div>
+        </div>
+
+        <div class="footer-col map">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d499.972216157001!2d85.3477923790162!3d27.68677276845951!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39eb198c45e4b4df%3A0x4e4e2d74eb2cba3c!2sM8PX%2BQ4H%2C%20Kathmandu%2044600!5e0!3m2!1sen!2snp!4v1755667614408!5m2!1sen!2snp" width="400" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+        </div>
+    </div>
+
+    <!-- Bottom Bar -->
+    <div class="footer-bottom">
+        © 2013 Vertex All rights reserved 
+        <br>
+        <a href="privacy_policy.html">Privacy Policy</a> | <a href="copyright.html">Copyright Statement</a>
+    </div>
+</footer>
+</section>
+
+<script src="acemedic.js"></script>
+
+</body>
+</html>

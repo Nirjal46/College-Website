@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Medical Science</title>
+    <style>
+        
+        * {
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 2100px;
+            margin: 0 auto;
+            padding-top: 80px;
+        }
+
+        body {
+            content: "";
+            background-size: cover;
+            background-attachment: fixed;
+        }
+
+        /* Button styling */
+        button {
+            background-color: #f0f0f0;
+            color: #2c8ce6;
+            border: 2px solid #ccc;
+            padding: 10px 20px;
+            margin: 5px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: all 0.3s ease;
+        }
+
+        button:hover {
+            background-color: #60a7f2;
+            color: white;
+            border-color: #60a7f2;
+            transform: translateY(-2px);
+        }
+
+        button:focus {
+            background-color: #033469;
+            color: white;
+            border-color: #033469;
+            outline: none;
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        .h2 {
+            border-bottom: 2px solid #e3f2ff;
+            padding-bottom: 5px;
+        }
+
+        .p {
+            max-width: 88%;
+            text-align: justify;
+            margin-left: 10vh;
+            padding: 15px;
+            border-radius: 5px;
+            margin-bottom: 20px;
+            font-size: 1.25rem;
+        }
+
+        #internship_1 {
+            padding-bottom: 5px;
+        }
+
+        .ol {
+            font-size: 1.25rem;
+        }
+
+        .all{
+        margin: 5px;
+        margin-top: 3vh;
+        background-color: rgba(151, 166, 179, 0.055);  
+        }
+
+        /* Fixed Navigation Bar */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background-color: rgb(179, 47, 47);
+            padding: 15px 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0px 20px;
+            margin-right: -1vh;
+        }
+
+        .logo {
+            color: white;
+            font-size: 18px;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+
+        .nav-item a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            padding: 10px 15px; 
+            border-radius: 5px;
+            transition: all 0.3s ease;
+        }
+
+        .nav-item a:hover {
+            background-color: rgba(255, 255, 255, 0.2);
+            transform: translateY(-2px);
+        }
+
+        /* Dropdown Content */
+    .nav-itm {
+        position: relative;
+        padding: 11px;
+    }
+
+    .nav-itm:hover .dropdown {
+        display: block;
+    }
+
+    .dropdown {
+        display: none;
+        position: absolute;
+        top: 40px;
+        left: 0;
+        background: rgba(179, 22, 22, 0.84);
+        box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+        border-radius: 4px;
+        text-decoration: none;
+    }
+
+    .dropdown a {
+        display: block;
+        padding: 15px 20px;
+        white-space: nowrap;
+        color: white;
+        text-decoration: none;
+    }
+
+    .dropdown a:hover {
+        background-color: #948181dd;
+        color: white;
+    }
+
+    .all_x{
+            padding-top: 80px;
+        }
+
+    #img{
+            padding: 0px;
+            margin-top: -85px;
+            margin-left: -8px;
+            margin-right: 0px;
+        }
+
+        #college{
+            display: inline-block;
+            background-color: rgb(166, 9, 9);
+            margin-top: -45px;
+            margin-left: 43px;
+            padding: 5px;
+            border:10px solid white;
+        }
+
+        /* Footer Main */
+    .footer-main {
+        margin-top: 30px;
+        display: flex;
+        justify-content: space-around;
+        flex-wrap: wrap;
+        padding: 30px 10px;
+        background-color: #fff;
+        border-top: 1px solid #ccc;
+    }
+
+    .footer-col {
+        flex: 1;
+        min-width: 200px;
+        margin: 10px;
+    }
+
+    .footer-col h3 {
+        margin-bottom: 10px;
+        font-size: 16px;
+    }
+
+    .footer-col ul {
+        list-style: none;
+        padding: 0;
+    }
+
+    .footer-col ul li {
+        margin-bottom: 8px;
+    }
+
+    .footer-col ul li a {
+        color: black;
+        text-decoration: none;
+    }
+
+    .footer-col ul li a:hover {
+        text-decoration: underline;
+    }
+
+    .social-icons a {
+        display: inline-block;
+        margin: 5px;
+        color: black;
+        font-size: 20px;
+        text-decoration: none;
+    } 
+
+    .map iframe {
+        width: 100%;
+        height: 200px;
+        border: 0;
+    } 
+
+    .footer-bottom {
+        background-color: #c42021;
+        color: white;
+        text-align: center;
+        padding: 15px 10px;
+        font-size: 14px;
+    }
+
+    .footer-bottom a {
+        color: white;
+        margin: 0 10px;
+        text-decoration: none;
+    }
+
+    .footer-bottom a:hover {
+        text-decoration: underline;
+    }
+
+    </style>
+</head>
+
+<body>
+        <!-- Fixed Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo" style="margin-left: -35vh;">Academic and Education</div>
+            <ul class="nav-menu">
+            <div class="nav-itm"><li class="nav-item"><a href="acedemic.html">Home</a></li></div>
+
+            <div class="nav-itm">
+            <a href="#" style="text-decoration: none; color: white;">About Us ▼</a>
+            <div class="dropdown">
+                <a href="aboutcollege.html">About College</a> <br>
+                <a href="university.html">About University</a> <br>
+            </div>
+        </div>
+
+        <div class="nav-itm">
+            <a href="#" style="text-decoration: none; color: white;">Admission ▼</a>
+            <div class="dropdown">
+                <a href="admission.html">Admission Form</a> <br>
+                <a href="scholarship.html">Admission Scholarship</a> <br>
+            </div>
+        </div>
+
+                <div class="nav-itm"><li class="nav-item"><a href="computer_science.html">Courses</a></li></div>
+                <div class="nav-itm"><li class="nav-item"><a href="contact_us.html">Contact Us</a></li></div>
+                <div class="nav-itm"><li class="nav-item"><a href="admission.html">Apply Now</a></li></div>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="all_x">
+    <div id="img">
+        <img src="aboutcollege.jpg" alt="College Image" width="1513vh" height="465vh"> 
+    </div>
+    <div id="college"><h1 style="color: aliceblue;">Medical Science</h1></div>
+    </div>
+
+    <div class="all">
+    <h1>Bachelor of Medical Science Course Structure</h1>
+    <section class="p">
+        <p style="margin-top: 5vh;">
+            Embark on a transformative journey with our three-year Medical Science
+            course, designed to ignite your passion for healing and innovation.
+            Through a blend of rigorous academics, hands-on lab work, and real-world
+            clinical exposure, you’ll master the foundations of human anatomy,
+            disease management, and cutting-edge research. Our expert faculty and
+            state-of-the-art facilities will equip you to diagnose, treat, and
+            prevent health challenges—while fostering empathy and leadership.
+            Whether you aspire to be a doctor, researcher, or healthcare pioneer,
+            this program is your gateway to saving lives and shaping the future of
+            medicine. Join us, and turn your calling into a career that matters.
+        </p>
+    </section>
+    <br /><br />
+
+    <!--Year selector buttons-->
+    <div style="margin-left: 10vh;">
+        <button onclick="showYear(1)" autofocus>Year 1</button>
+        <button onclick="showYear(2)">Year 2</button>
+        <button onclick="showYear(3)">Year 3</button>
+        <button onclick="showYear(4)">Year 4</button>
+        
+    </div>
+    <br /><br />
+
+    <!-- Year 1 Content -->
+    <div id="year1">
+        <section class="p">
+            <p>
+                You will learn essential skills required by every healthcare
+                professional, along with a foundational understanding of the human
+                body through courses in anatomy, physiology, biochemistry, and
+                pathology. The curriculum will also help you develop critical clinical
+                skills, patient communication techniques, and ethical decision-making
+                abilities. Through hands-on training and case studies, you’ll
+                cultivate problem-solving expertise, teamwork, and compassionate
+                care—qualities vital in modern medicine. The program nurtures both
+                scientific rigor and empathy, preparing you to adapt to advancements
+                in medical technology and evolving healthcare challenges. Whether
+                diagnosing illnesses, developing treatment plans, or improving patient
+                outcomes, your journey here will shape you into a skilled, innovative,
+                and patient-centered medical professional.
+            </p>
+        </section>
+        <h2 class="h2" style="margin-top: 1vh; margin-left: 10vh;">Year 1: Foundational Core Units</h2>
+    
+    <div class="ol" style="margin-left: 10vh;">
+        <ol>
+            <li style="margin-top: 2vh;">Human Anatomy & Physiology I</li>
+            <li style="margin-top: 2vh;">Introduction to body systems (musculoskeletal, cardiovascular)</li>
+            <li style="margin-top: 2vh;">Biochemistry & Cell Biology</li>
+            <li style="margin-top: 2vh;">Biomolecules, metabolism, and cellular processes</li>
+            <li style="margin-top: 2vh;">Medical Microbiology I</li>
+            <li style="margin-top: 2vh;">Bacteria, viruses, and basic immunology</li>
+            <li style="margin-top: 2vh;">Scientific Communication</li>
+            <li style="margin-top: 2vh;">Academic writing, data presentation</li>
+        </ol>
+    </div>
+    <h2 style="margin-top: 5vh; margin-left: 10vh;">Electives (Choose 1–2)</h2>
+    <div class="ol" style="margin-left: 10vh;">
+        <ul>
+            <li style="margin-top: 2vh;">Introduction to Public Health</li>
+
+            <li style="margin-top: 2vh;">Basic Pharmacology</li>
+
+            <li style="margin-top: 2vh;">Psychology for Health Sciences</li>
+        </ul>
+    </div>
+    </div>
+
+    <!--Year 2 content-->
+    <div id="year2" style="display: none; margin-left: 10vh;">
+        <section class="p">
+            <p style="margin-left: -10vh;">
+                A diverse range of clinical and scientific skills will be mastered,
+                including advanced diagnostic frameworks, evidence-based treatment
+                planning methodologies, and cutting-edge medical technologies. You'll
+                develop deeper analytical abilities for interpreting lab results,
+                imaging studies, and patient histories, while refining your clinical
+                decision-making process. The program cultivates both technical
+                expertise in medical procedures and the critical thinking required for
+                complex case management. We foster innovative approaches to patient
+                care, encouraging creative problem-solving for emerging health
+                challenges. Through hands-on training and research opportunities,
+                you'll build the independent learning skills essential for lifelong
+                medical practice and adapting to breakthroughs in healthcare science.
+            </p>
+        </section>
+
+        <h2 class="h2" style="margin-top: 1vh;">Year 2: Intermediate Core Units</h2>
+        <div class="ol">
+        <ol>
+            <li style="margin-top: 2vh;">Pathology</li>
+            <li style="margin-top: 2vh;">Disease mechanisms (inflammation, neoplasia)</li>
+            <li style="margin-top: 2vh;">Pharmacology & Therapeutics</li>
+            <li style="margin-top: 2vh;">Drug actions, pharmacokinetics</li>
+            <li style="margin-top: 2vh;">Human Anatomy & Physiology II</li>
+            <li style="margin-top: 2vh;">Neuroendocrine, renal, and respiratory systems</li>
+            <li style="margin-top: 2vh;">Research Methods in Medicine</li>
+            <li style="margin-top: 2vh;">Experimental design, statistics</li>
+        </ol> </div>
+        <h2 style="margin-top: 5vh;">Electives (Choose 1–2)</h2>
+        <div class="ol">
+        <ul>
+            <li style="margin-top: 2vh;">Medical Genetics</li>
+
+            <li style="margin-top: 2vh;">Clinical Immunology</li>
+
+            <li style="margin-top: 2vh;">Epidemiology</li>
+        </ul> </div>
+
+        <h2 id="internship_1" style="margin-top: 35px; margin-bottom: -5px; margin-top: 5vh;">
+            Internship (14 weeks)
+        </h2>
+        <p style="font-size: 1.25rem; margin-top: 2vh; max-width: 92.5%;">
+            Students will undertake an Internship/Medical Training for a minimum
+            period of 14 weeks to prepare them for a smooth transition from the
+            classroom to the working environment.
+        </p>
+    </div>
+
+    <!-- Year 3 Content -->
+    <div id="year3" style="display: none; margin-left: 10vh;">
+        <section class="p">
+            <p style="margin-left: -10vh;">
+                Building on your foundational medical knowledge and clinical
+                experience, you will expand your expertise across key healthcare
+                disciplines including advanced diagnostics, evidence-based treatment
+                protocols, and emerging medical technologies. The program will refine
+                both your clinical skills and professional competencies in patient
+                care. You'll deepen your understanding of cutting-edge areas like
+                precision medicine, medical informatics, and biotechnology. Your
+                final-year capstone project will challenge you to research and develop
+                solutions for real healthcare challenges, combining scientific
+                knowledge with clinical reasoning. Through this immersive experience,
+                you'll demonstrate your ability to integrate medical expertise,
+                critical analysis, and compassionate care – culminating in a
+                professional portfolio showcasing your readiness for medical practice.
+            </p>
+        </section>
+
+        <h2 class="h2" style="margin-top: 1vh;">Year 3: Advanced Core Units</h2>
+        <div class="ol">
+        <ol>
+            <li style="margin-top: 2vh;">Clinical Biochemistry</li>
+            <li style="margin-top: 2vh;">Diagnostic biomarkers, lab techniques</li>
+            <li style="margin-top: 2vh;">Advanced Microbiology & Infectious Diseases</li>
+            <li style="margin-top: 2vh;">Antimicrobial resistance, emerging pathogens</li>
+            <li style="margin-top: 2vh;">Independent study in a chosen medical field</li>
+            <li style="margin-top: 2vh;">Evidence-Based Practice</li>
+        </ol></div>
+        <h2 style="margin-top: 5vh;">Electives (Choose 1)</h2>
+        <div class="ol">
+        <ul>
+            <li style="margin-top: 2vh;">Cancer Biology</li>
+            <li style="margin-top: 2vh;">Global Health Policy</li>
+            <li style="margin-top: 2vh;">Forensic Medicine</li>
+        </ul> </div>
+    </div>
+
+    <!-- Year 4 content -->
+
+    <div id="year4" style="display: none; margin-left: 10vh;">
+        <section class="p">
+            <p style="margin-left: -10vh;">
+                This is where your dedication meets its purpose. Every anatomy lab, clinical rotation, and late night study session has prepared you to step into the sacred role of a healer. As you stand on the brink of your medical career, remember that you are not just learning protocols you are becoming the bridge between science and humanity. Whether diagnosing complex conditions, pioneering research, or providing compassionate care, you hold the power to change lives. The world needs healers who combine cutting edge knowledge with unwavering empathy. Stay curious. Stay resilient. Your hands will mend bodies, your wisdom will guide decisions, and your compassion will restore hope. This is more than a degree it’s your oath to serve.<br><strong style="color: rgb(246, 148, 148); background-color: #e3f2ff;"> The future of healthcare begins with you!</strong>
+            </p>
+            </section>
+        <h2 class="h2" style="margin-top: 1vh;">Year 4: Capstone & Professional Preparation</h2>
+        <h2 style="margin-top: 3vh;">Core Modules:</h2>
+        <div class="ol">
+        <ol>
+            <li style="margin-top: 2vh;">Research Project / Capstone</li>
+            <li style="margin-top: 2vh;">Special Topics in Medical Science</li>
+            <li style="margin-top: 2vh;">Public Health / Community Medicine</li>
+            <li style="margin-top: 2vh;">Advanced Pharmacology</li>
+            <li style="margin-top: 2vh;">Human Genetics</li>
+            <li style="margin-top: 2vh;">Advanced Lab Practice</li>
+        </ol>
+        </div>
+
+        <h2 style="margin-top: 5vh;">Elective Units</h2>
+        <div class="ol">
+        <ul>
+            <li style="margin-top: 2vh;">Bioethics / Epidemiology</li>
+            <li style="margin-top: 2vh;">Neuroscience</li>
+        </ul> </div>
+    </div>
+    </div>
+
+    <!-- Credit Points -->
+    <div class="credit" style="margin-top: 7vh; max-width: 88%; margin-left: 38vh; display: flex; gap: 22vh;">
+        <div class="duration">
+            <h2>🕜 Duration</h2>
+            <p style="margin-top: 2vh; color: rgb(224, 28, 28);">3 Years (6 Samesters)</p>
+        </div>
+        <div class="credit_point">
+            <h2>📆 Credit Hour</h2>
+            <p style="margin-top: 2vh; color: rgb(204, 28, 28);">123</p>
+        </div>
+        <div class="timing">
+            <h2>⏰ College Timing</h2>
+            <p style="margin-top: 2vh;"><span style="color: rgb(202, 31, 31);">7:00 a.m. to 11:30 a.m.-</span> Lecture Hour</p>
+        </div>
+    </div>
+
+    <!-- Career Outcome -->
+    <div class="career" style="max-width: 88%; margin-left: 10vh; margin-top: 7vh;">
+        <h1 style="margin-left: -83%;">Career Options</h1>
+        <p style="margin-top: 3vh; font-size: 19px;">There are many career options within the medical science field and in healthcare organizations that depend on skilled professionals for quality treatment, research, and innovation. Careers in medical science are expected to see consistent growth, offer competitive salaries above the national average, and provide excellent job stability. Graduates can pursue diverse roles in clinical practice, laboratory research, public health, biotechnology, and pharmaceuticals, with opportunities for specialization and advancement. The demand for medical science professionals ensures strong employment prospects and rewarding career pathways worldwide.</p>
+
+        <div class="career_list">
+            <ul style="list-style: none; margin-top: 3vh;">
+                <li style="margin-top: 2vh; font-size: 19px;">✅Medical Laboratory Scientist</li>
+                <li style="margin-top: 2vh; font-size: 19px;">✅Biomedical Scientist</li>
+                <li style="margin-top: 2vh; font-size: 19px;">✅Clinical Research Associate</li>
+                <li style="margin-top: 2vh; font-size: 19px;">✅Pharmaceutical Scientist</li>
+                <li style="margin-top: 2vh; font-size: 19px;">✅Forensic Scientist</li>
+                <li style="margin-top: 2vh; font-size: 19px;">✅Public Health Officer</li>
+                <li style="margin-top: 2vh; font-size: 19px;">✅Biotechnologist</li>
+                <li style="margin-top: 2vh; font-size: 19px;">✅Pathology Assistant</li>
+                <li style="margin-top: 2vh; font-size: 19px;">✅Healthcare Consultant</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Footer Main -->
+    <section>
+    <div class="footer-main">
+        <div class="footer-col">
+            <h3>Main Navigation</h3>
+            <ul>
+                <li><a href="acedemic.html">Home</a></li>
+                <li><a href="aboutcollege.html">About College</a></li>
+                <li><a href="computer_science.html">Courses</a></li>
+                <li><a href="#">Notice & Event</a></li>
+                <li><a href="contact_us.html">Contact</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h3>Admission For</h3>
+            <ul>
+                <li><a href="admission.html">How To Apply</a></li>
+                <li><a href="#">Dates & Deadlines</a></li>
+                <li><a href="#">Students Activities</a></li>
+                <li><a href="#">Support & Guidance</a></li>
+                <li><a href="#">Schedule A Tour</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="admission.html">Apply Now</a></li>
+                <li><a href="#">Blog</a></li>
+                <li><a href="#">Teachers</a></li>
+                <li><a href="#">Alumni Club</a></li>
+                <li><a href="#">Career</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h3>Contact</h3>
+            <p>Tinkune, Kathmandu<br>
+            info@vertex.edu.np<br>
+            <strong>01-5919840, 9805560245</strong></p>
+            <div class="social-icons">
+                <a href="#">🔗</a>
+                <a href="#">📘</a>
+                <a href="#">📸</a>
+                <a href="#">▶️</a>
+            </div>
+        </div>
+
+        <div class="footer-col map">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d499.972216157001!2d85.3477923790162!3d27.68677276845951!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39eb198c45e4b4df%3A0x4e4e2d74eb2cba3c!2sM8PX%2BQ4H%2C%20Kathmandu%2044600!5e0!3m2!1sen!2snp!4v1755667614408!5m2!1sen!2snp" width="400" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+        </div>
+    </div>
+
+    <!-- Bottom Bar -->
+    <div class="footer-bottom">
+        © 2013 Vertex All rights reserved 
+        <br>
+        <a href="privacy_policy.html">Privacy Policy</a> | <a href="copyright.html">Copyright Statement</a>
+    </div>
+</footer>
+</section>
+
+    <script>
+        // Shows selected year content
+        const showYear = (yearNumber) => {
+            // Hide all year contents
+            document.getElementById("year1").style.display = "none";
+            document.getElementById("year2").style.display = "none";
+            document.getElementById("year3").style.display = "none";
+            document.getElementById("year4").style.display = "none";
+
+            // Show selected year content
+            document.getElementById("year" + yearNumber).style.display = "block";
+        };
+    </script>
+</body>
+
+</html>

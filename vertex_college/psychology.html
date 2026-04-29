@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Psychology</title>
+        <style>
+         * {
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 2100px;
+            margin: 0 auto;
+            padding-top: 80px;
+        }
+
+        body {
+            content: "";
+            background-size: cover;
+            background-attachment: fixed;
+        }
+
+        button {
+            background-color: #f0f0f0;
+            color: #2c8ce6;
+            border: 2px solid #ccc;
+            padding: 10px 20px;
+            margin: 5px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: all 0.3s ease;
+        }
+
+        button:hover {
+            background-color: #60a7f2;
+            color: white;
+            border-color: #60a7f2;
+            transform: translateY(-2px);
+        }
+
+        button:focus {
+            background-color: #033469;
+            color: white;
+            border-color: #033469;
+            outline: none;
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        .h2 {
+            border-bottom: 2px solid #e3f2ff;
+            padding-bottom: 5px;
+        }
+
+        .p {
+            max-width: 88%;
+            text-align: justify;
+            margin-left: 10vh;
+            padding: 15px;
+            border-radius: 5px;
+            margin-bottom: 20px;
+            font-size: 1.25rem;
+        }
+
+        .ol {
+            font-size: 1.25rem;
+        }
+
+        .all{
+            margin: 5px;
+            margin-top: 3vh;
+            background-color: rgba(178, 194, 207, 0.2); 
+        }
+
+        /* Fixed Navigation Bar */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background-color: rgb(179, 47, 47);
+            padding: 15px 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0px 20px;
+            margin-right: -1vh;
+        }
+
+        .logo {
+            color: white;
+            font-size: 18px;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+
+        .nav-item a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            padding: 10px 15px; 
+            border-radius: 5px;
+            transition: all 0.3s ease;
+        }
+
+        .nav-item a:hover {
+            background-color: rgba(255, 255, 255, 0.2);
+            transform: translateY(-2px);
+        }
+
+    /* Dropdown Content */
+    .nav-itm {
+        position: relative;
+        padding: 11px;
+    }
+
+    .nav-itm:hover .dropdown {
+        display: block;
+    }
+
+    .dropdown {
+        display: none;
+        position: absolute;
+        top: 40px;
+        left: 0;
+        background: rgba(179, 22, 22, 0.84);
+        box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+        border-radius: 4px;
+        text-decoration: none;
+    }
+
+    .dropdown a {
+        display: block;
+        padding: 15px 20px;
+        white-space: nowrap;
+        color: white;
+        text-decoration: none;
+    }
+
+    .dropdown a:hover {
+        background-color: #948181dd;
+        color: white;
+    }
+
+    .all_x{
+            padding-top: 80px;
+        }
+
+    #img{
+            padding: 0px;
+            margin-top: -85px;
+            margin-left: -8px;
+            margin-right: 0px;
+        }
+
+        #college{
+            display: inline-block;
+            background-color: rgb(166, 9, 9);
+            margin-top: -45px;
+            margin-left: 43px;
+            padding: 5px;
+            border:10px solid white;
+        }
+
+        /* Footer Main */
+    .footer-main {
+        margin-top: 30px;
+        display: flex;
+        justify-content: space-around;
+        flex-wrap: wrap;
+        padding: 30px 10px;
+        background-color: #fff;
+        border-top: 1px solid #ccc;
+    }
+
+    .footer-col {
+        flex: 1;
+        min-width: 200px;
+        margin: 10px;
+    }
+
+    .footer-col h3 {
+        margin-bottom: 10px;
+        font-size: 16px;
+    }
+
+    .footer-col ul {
+        list-style: none;
+        padding: 0;
+    }
+
+    .footer-col ul li {
+        margin-bottom: 8px;
+    }
+
+    .footer-col ul li a {
+        color: black;
+        text-decoration: none;
+    }
+
+    .footer-col ul li a:hover {
+        text-decoration: underline;
+    }
+
+    .social-icons a {
+        display: inline-block;
+        margin: 5px;
+        color: black;
+        font-size: 20px;
+        text-decoration: none;
+    } 
+
+    .map iframe {
+        width: 100%;
+        height: 200px;
+        border: 0;
+    } 
+
+    .footer-bottom {
+        background-color: #c42021;
+        color: white;
+        text-align: center;
+        padding: 15px 10px;
+        font-size: 14px;
+    }
+
+    .footer-bottom a {
+        color: white;
+        margin: 0 10px;
+        text-decoration: none;
+    }
+
+    .footer-bottom a:hover {
+        text-decoration: underline;
+    }
+    </style>
+</head>
+
+<body>
+    <!-- Fixed Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo" style="margin-left: -35vh;">Academic and Education</div>
+            <ul class="nav-menu">
+            <div class="nav-itm"><li class="nav-item"><a href="acedemic.html">Home</a></li></div>
+
+            <div class="nav-itm">
+            <a href="#" style="text-decoration: none; color: white;">About Us ▼</a>
+            <div class="dropdown">
+                <a href="aboutcollege.html">About College</a> <br>
+                <a href="university.html">About University</a> <br>
+            </div>
+        </div>
+
+        <div class="nav-itm">
+            <a href="#" style="text-decoration: none; color: white;">Admission ▼</a>
+            <div class="dropdown">
+                <a href="admission.html">Admission Form</a> <br>
+                <a href="scholarship.html">Admission Scholarship</a> <br>
+            </div>
+        </div>
+
+                <div class="nav-itm"><li class="nav-item"><a href="computer_science.html">Courses</a></li></div>
+                <div class="nav-itm"><li class="nav-item"><a href="contact_us.html">Contact Us</a></li></div>
+                <div class="nav-itm"><li class="nav-item"><a href="admission.html">Apply Now</a></li></div>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="all_x">
+    <div id="img">
+        <img src="aboutcollege.jpg" alt="College Image" width="1513vh" height="465vh"> 
+    </div>
+    <div id="college"><h1 style="color: aliceblue;">Psychology</h1></div>
+    </div>
+
+    <div class="all">
+        <h1>Bachelor of Psychology Course Structure</h1>
+        <section class="p">
+            <p style="margin-top: 5vh;">
+                A Bachelor of Psychology is a transformative journey that equips you to explore the depths of human behavior and mental processes, blending scientific rigor with compassionate insight to address society's most pressing psychological challenges. Whether researching cognitive processes, developing therapeutic interventions, or designing workplace well-being programs, this program provides the theoretical foundation and practical skills to make a meaningful difference across diverse fields. Through hands-on research projects, clinical observations, and community engagements, you'll master core areas like developmental psychology, neuroscience, and counseling techniques. Psychology isn't just about theories—it's about empathy, critical thinking, and transforming lives through evidence-based practice. With growing global recognition of mental health's importance, your expertise will open doors to rewarding careers in clinical practice, organizational development, research, and beyond. Embrace this opportunity to understand, heal, and empower—your path to becoming a catalyst for positive change begins here, where scientific inquiry meets human connection.
+                </p>
+        </section> <br><br>
+
+
+    <!--Year selector buttons-->
+    <div style="margin-left: 10vh;">
+        <button onclick="showYear(1)" autofocus>Year 1</button>
+        <button onclick="showYear(2)">Year 2</button>
+        <button onclick="showYear(3)">Year 3</button>
+        <button onclick="showYear(4)">Year 4</button>
+    </div>
+    <br><br>
+
+    <!--Year 1 content-->
+    <div id="year1">
+        <section class="p">
+            <p>
+                You will master foundational psychological principles essential for all behavioral science professionals, gaining core knowledge in cognitive processes, developmental psychology, neuroscience, and research methodologies. Through hands-on labs in psychological assessment, data analysis, and counseling techniques, you'll develop both scientific expertise and practical intervention skills. The curriculum cultivates critical thinking, empathy, and evidence-based approaches to human challenges—preparing you to assess, understand, and optimize mental health solutions across settings like clinical practice, organizations, and community programs. By blending theory with real-world case studies, we nurture the compassionate curiosity and analytical rigor needed to advance wellbeing and decode the complexities of the human mind.
+            </p>
+        </section>  
+        <h2 class="h2" style="margin-top: 1vh; margin-left: 10vh;">Year 1: Foundations of Psychology</h2>
+        <h2 style="margin-left: 10vh; margin-top: 3vh;">Core Modules:</h2>
+        
+            <div class="ol" style="margin-left: 10vh;">
+        <ol>
+            <li style="margin-top: 2vh;">Introduction to Psychology (History & Key Theories)</li>
+            <li style="margin-top: 2vh;">Research Methods & Statistics in Psychology</li>
+            <li style="margin-top: 2vh;">Biological Psychology (Brain & Behavior)</li>
+            <li style="margin-top: 2vh;">Developmental Psychology (Lifespan Studies)</li>
+            <li style="margin-top: 2vh;">Academic Writing & Critical Analysis</li>
+            <li style="margin-top: 2vh;">Social Psychology (Group Dynamics)</li>
+        </ol>
+    </div>
+    <h2 style="margin-left: 10vh; margin-top: 5vh;">Electives (Choose 1)</h2>
+    <div class="ol" style="margin-left: 10vh;">
+        <ul>         
+            <li style="margin-top: 2vh;">Introduction to Neuroscience</li>
+            <li style="margin-top: 2vh;">Positive Psychology</li>
+            <li style="margin-top: 2vh;">Cross-Cultural Communication</li>
+        </ul>
+    </div>
+    </div>
+
+        
+    <!--Year 2 content-->
+        <div id="year2" style="display: none; margin-left: 10vh;">
+        <section class="p">
+            <p style="margin-left: -10vh;">
+                You will develop a versatile skill set, mastering psychological assessment methods, advanced research frameworks, and evidence-based intervention strategies for complex human behaviors. Through hands-on training in cutting-edge diagnostic tools, data analysis techniques, and therapeutic modalities, you’ll refine your clinical reasoning and case conceptualization abilities. The program cultivates innovative thinking and independent research skills, empowering you to transform theoretical knowledge into practical mental health solutions—preparing you to excel in diverse clinical, organizational, and research environments where human understanding drives meaningful change.
+            </p>
+        </section>
+
+        <h2 class="h2" style="margin-top: 1vh;">Year 2: Core Descilplines & Applied Skills</h2>
+        <h2 style="margin-top: 3vh;">Core Modules:</h2>
+        <div class="ol">
+        <ol>
+            <li style="margin-top: 2vh;">Cognitive Psychology (Memory, Perception, Thinking)</li>
+            <li style="margin-top: 2vh;">Abnormal Psychology</li>
+            <li style="margin-top: 2vh;">Personality Theories</li>
+            <li style="margin-top: 2vh;">Psychological Testing & Assessment</li>
+            <li style="margin-top: 2vh;">Data Analysis (SPSS/R)</li>
+        </ol> </div>
+        <h2 style="margin-top: 5vh;">Electives (Choose 2)</h2>
+        <div class="ol">
+        <ul>
+            <li style="margin-top: 2vh;">Forensic Psychology</li>
+            <li style="margin-top: 2vh;">Health Psychology</li>
+            <li style="margin-top: 2vh;">Psychology of Addiction</li>
+            <li style="margin-top: 2vh;">Industrial-Organizational Psychology</li>
+        </ul></div> 
+        </div>
+
+
+    <!-- Year 3 Content -->
+    <div id="year3" style="display: none; margin-left: 10vh;">
+        <section class="p">
+            <p style="margin-left: -10vh;">
+                Building on your foundational knowledge and practical experience, you will expand your expertise across core psychological disciplines while refining your clinical and research skills. You’ll deepen your proficiency in advanced assessment tools, intervention strategies, and emerging areas like neuropsychology or behavioral analytics. Your capstone project will challenge you to design, implement, and evaluate solutions for real-world mental health or organizational challenges. By integrating theoretical knowledge with evidence-based practice, you’ll demonstrate critical thinking, empathy, and innovative problem-solving abilities—culminating in a professional portfolio that showcases your psychological expertise and readiness to address human challenges in clinical, research, or organizational settings.
+            </p>
+        </section>
+
+        <h2 class="h2" style="margin-top: 1vh;">Year 3: Specialization & Practical Training</h2>
+        <h2 style="margin-top: 3vh;">Core Modules:</h2>
+        <div class="ol">
+        <ol>
+            <li style="margin-top: 2vh;">Clinical Psychology Basics</li>
+            <li style="margin-top: 2vh;">Counseling Techniques</li>
+            <li style="margin-top: 2vh;">Internship (100+ hours in community/clinical settings)</li>
+            <li style="margin-top: 2vh;">Advanced Research Projects</li>
+
+        <h3 class="h2" style="margin-top: 3vh; margin-left: -5.5vh;">Specialization Tracks (Choose 1)</h3>
+        <ul>
+            <h4 style="margin-top: 3vh; margin-left: -6vh;">A. Clinical/Counseling:</h4>
+            <li style="margin-top: 2vh; margin-left: -6vh;">Child & Adolescent Therapy</li>
+            <li style="margin-top: 2vh; margin-left: -6vh;">Trauma and Crisis Intervention</li>
+        </ul>
+
+        <ul>
+            <h4 style="margin-top: 3vh; margin-left: -6vh;">B. Organizational Psychology:</h4>
+            <li style="margin-top: 2vh; margin-left: -6vh;">Workplace Motivation</li>
+            <li style="margin-top: 2vh; margin-left: -6vh;">Human Resource Psychology</li>
+        </ul>
+
+        <ul>
+            <h4 style="margin-top: 3vh; margin-left: -6vh;">C. Cognitive Neuroscience:</h4>
+            <li style="margin-top: 2vh; margin-left: -6vh;">Neuroimaging Techniques</li>
+            <li style="margin-top: 2vh; margin-left: -6vh;">Behavioral Genetics</li>
+        </ul>
+    
+    </div>
+        <h2 style="margin-top: 5vh;">Open Electives (Choose 1)</h2>
+        <div class="ol">
+        <ul>
+            <li style="margin-top: 2vh;">Art Therapy</li>
+            <li style="margin-top: 2vh;">Cyberpsychology (Digital Behavior)</li>
+            <li style="margin-top: 2vh;">Psychology of AI & Technology</li>
+        </ul> </div>
+    </div>
+
+    <!-- Year 4 Content -->
+    <div id="year4" style="display: none; margin-left: 10vh;">
+        <section class="p">
+            <p style="margin-left: -10vh;">
+                This is where insight meets transformation. As you stand at the threshold of your psychology journey, remember: every case study, research project, and moment of empathetic connection has prepared you to understand and heal the human experience. Your final year is more than a requirement—it’s your calling. Whether guiding mental health breakthroughs, designing workplace wellbeing programs, or unlocking cognitive mysteries, you’re now the bridge between theory and human impact. Stay compassionate. Embrace complexity. The world needs psychologists who don’t just observe behavior but transform lives. Your legacy of understanding begins today.
+            </p>
+            </section>
+        <h2 class="h2" style="margin-top: 1vh;">Year 4: Advanced Studies & Capstone</h2>
+        <h2 style="margin-top: 3vh;">Core Modules:</h2>
+        <div class="ol">
+        <ol>
+            <li style="margin-top: 2vh;">Ethics & Professional Practice</li>
+            <li style="margin-top: 2vh;">Thesis (Original Research Project)</li>
+            <li style="margin-top: 2vh;">Advanced Psychopathology</li>
+        </ol>
+        </div>
+
+        <h2 style="margin-top: 5vh;">Electives (Choose 3)</h2>
+        <div class="ol">
+        <ul>
+            <li style="margin-top: 2vh;">Neuropsychology</li>
+            <li style="margin-top: 2vh;">Sports Psychology</li>
+            <li style="margin-top: 2vh;">Positive Organizational Behavior</li>
+            <li style="margin-top: 2vh;">Criminal Profiling</li>
+            <li style="margin-top: 2vh;">Mindfulness-Based Interventions</li>
+            <li style="margin-top: 2vh;">Psychology of Leadership</li>
+        </ul> </div>
+    </div>
+    </div>
+
+    <!-- Credit Points -->
+    <div class="credit" style="margin-top: 7vh; max-width: 88%; margin-left: 38vh; display: flex; gap: 22vh;">
+        <div class="duration">
+            <h2>🕜 Duration</h2>
+            <p style="margin-top: 2vh; color: rgb(224, 28, 28);">3 Years (6 Samesters)</p>
+        </div>
+        <div class="credit_point">
+            <h2>📆 Credit Hour</h2>
+            <p style="margin-top: 2vh; color: rgb(204, 28, 28);">123</p>
+        </div>
+        <div class="timing">
+            <h2>⏰ College Timing</h2>
+            <p style="margin-top: 2vh;"><span style="color: rgb(202, 31, 31);">7:00 a.m. to 11:30 a.m.-</span> Lecture Hour</p>
+        </div>
+    </div>
+
+    <!-- Career Outcome -->
+    <div class="career" style="max-width: 88%; margin-left: 10vh; margin-top: 7vh;">
+        <h1 style="margin-left: -83%;">Career Options</h1>
+        <p style="margin-top: 3vh; font-size: 19px;">There are many career opportunities within the field of psychology and in organizations that rely on psychological expertise to improve mental health, workplace performance, and overall well-being. Careers in psychology are experiencing steady growth, offering competitive salaries, high demand across healthcare, education, and corporate sectors, and strong employment prospects. Graduates can pursue diverse pathways ranging from clinical practice and counseling to research, human resources, and community services, with excellent opportunities for career advancement and specialization.</p>
+
+        <div class="career_list">
+            <ul style="list-style: none; margin-top: 3vh;">
+                <li style="margin-top: 2vh; font-size: 19px;">✅Clinical Psychologist</li>
+                <li style="margin-top: 2vh; font-size: 19px;">✅Counseling Psychologist</li>
+                <li style="margin-top: 2vh; font-size: 19px;">✅Industrial-Organizational Psychologist</li>
+                <li style="margin-top: 2vh; font-size: 19px;">✅Forensic Psychologist</li>
+                <li style="margin-top: 2vh; font-size: 19px;">✅Health Psychologist</li>
+                <li style="margin-top: 2vh; font-size: 19px;">✅Neuropsychologist</li>
+                <li style="margin-top: 2vh; font-size: 19px;">✅Human Resources Specialist</li>
+                <li style="margin-top: 2vh; font-size: 19px;">✅Social Worker</li>
+                <li style="margin-top: 2vh; font-size: 19px;">✅Sports Psychologist</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Footer Main -->
+    <section>
+    <div class="footer-main">
+        <div class="footer-col">
+            <h3>Main Navigation</h3>
+            <ul>
+                <li><a href="acedemic.html">Home</a></li>
+                <li><a href="aboutcollege.html">About College</a></li>
+                <li><a href="computer_science.html">Courses</a></li>
+                <li><a href="#">Notice & Event</a></li>
+                <li><a href="contact_us.html">Contact</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h3>Admission For</h3>
+            <ul>
+                <li><a href="admission.html">How To Apply</a></li>
+                <li><a href="#">Dates & Deadlines</a></li>
+                <li><a href="#">Students Activities</a></li>
+                <li><a href="#">Support & Guidance</a></li>
+                <li><a href="#">Schedule A Tour</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="admission.html">Apply Now</a></li>
+                <li><a href="#">Blog</a></li>
+                <li><a href="#">Teachers</a></li>
+                <li><a href="#">Alumni Club</a></li>
+                <li><a href="#">Career</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h3>Contact</h3>
+            <p>Tinkune, Kathmandu<br>
+            info@vertex.edu.np<br>
+            <strong>01-5919840, 9805560245</strong></p>
+            <div class="social-icons">
+                <a href="#">🔗</a>
+                <a href="#">📘</a>
+                <a href="#">📸</a>
+                <a href="#">▶️</a>
+            </div>
+        </div>
+
+        <div class="footer-col map">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d499.972216157001!2d85.3477923790162!3d27.68677276845951!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39eb198c45e4b4df%3A0x4e4e2d74eb2cba3c!2sM8PX%2BQ4H%2C%20Kathmandu%2044600!5e0!3m2!1sen!2snp!4v1755667614408!5m2!1sen!2snp" width="400" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+        </div>
+    </div>
+
+    <!-- Bottom Bar -->
+    <div class="footer-bottom">
+        © 2013 Vertex All rights reserved 
+        <br>
+        <a href="privacy_policy.html">Privacy Policy</a> | <a href="copyright.html">Copyright Statement</a>
+    </div>
+</footer>
+</section>
+
+        <script>
+        // Shows selected year content
+        const showYear = (yearNumber) => {
+            // Hide all year contents
+            document.getElementById("year1").style.display = "none";
+            document.getElementById("year2").style.display = "none";
+            document.getElementById("year3").style.display = "none";
+            document.getElementById("year4").style.display = "none";
+            // Show selected year content
+            document.getElementById("year" + yearNumber).style.display = "block";
+        };
+    </script>
+
+
+</body>
+</html>

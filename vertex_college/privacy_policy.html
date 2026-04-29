@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy</title>
+    <style>
+        * {
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 2100px;
+            margin: 0 auto;
+            padding-top: 80px;
+        }
+
+        body {
+            content: "";
+            background-size: cover;
+            background-attachment: fixed;
+        }
+
+        #img{
+            margin-top: -11.5vh;
+            margin-left: -8px;
+            margin-right: 0px;
+        }
+
+        #college{
+            display: inline-block;
+            background-color: rgb(166, 9, 9);
+            color: aliceblue;
+            margin-top: -45px;
+            margin-left: 223px;
+            padding: 5px;
+            border:10px solid white;
+        }
+
+        .all{
+            padding-top: 80px;
+        }
+
+        /* Fixed Navigation Bar */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background-color: rgb(179, 47, 47);
+            padding: 15px 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0px 20px;
+            margin-right: -1vh;
+        }
+
+        .logo {
+            color: white;
+            font-size: 18px;
+            font-weight: bold;
+            text-transform: uppercase;
+            margin-left: -15vh;
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+
+        .nav-item a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            padding: 10px 15px; 
+            border-radius: 5px;
+            transition: all 0.3s ease;
+        }
+
+        .nav-item a:hover {
+            background-color: rgba(255, 255, 255, 0.2);
+            transform: translateY(-2px);
+        }
+
+    /* Dropdown Content */
+    .nav-itm {
+        position: relative;
+        padding: 11px;
+    }
+
+    .nav-itm:hover .dropdown {
+        display: block;
+    }
+
+    .dropdown {
+        display: none;
+        position: absolute;
+        top: 40px;
+        left: 0;
+        background: rgba(179, 22, 22, 0.84);
+        box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+        border-radius: 4px;
+        text-decoration: none;
+    }
+
+    .dropdown a {
+        display: block;
+        padding: 15px 20px;
+        white-space: nowrap;
+        color: white;
+        text-decoration: none;
+    }
+
+    .dropdown a:hover {
+        background-color: #948181dd;
+        color: white;
+    }
+
+    /* Content */
+    .all1{
+        max-width: 49%;
+        margin-left: 390px;
+        margin-top: 6vh;
+        text-align: justify;
+        color: red;
+    }
+
+    .ul{
+        margin-top: 2vh;
+    }
+
+    .paragraph{
+        margin-top: 2vh;
+    }
+
+    .remarketing{
+        margin-top: 3vh;
+    }
+
+    .securing_information{
+        margin-top: 3vh;
+    }
+
+    .disclosure{
+        margin-top: 3vh;
+    }
+
+    .forums{
+        margin-top: 3vh;
+    }
+
+    .further_information{
+        margin-top: 3vh;
+    }
+
+    .changes{
+        margin-top: 3vh;
+    }
+
+    /* Footer Main */
+    .footer-main {
+        margin-top: 30px;
+        display: flex;
+        justify-content: space-around;
+        flex-wrap: wrap;
+        padding: 30px 10px;
+        background-color: #fff;
+        border-top: 1px solid #ccc;
+    }
+
+    .footer-col {
+        flex: 1;
+        min-width: 200px;
+        margin: 10px;
+    }
+
+    .footer-col h3 {
+        margin-bottom: 10px;
+        font-size: 16px;
+    }
+
+    .footer-col ul {
+        list-style: none;
+        padding: 0;
+    }
+
+    .footer-col ul li {
+        margin-bottom: 8px;
+    }
+
+    .footer-col ul li a {
+        color: black;
+        text-decoration: none;
+    }
+
+    .footer-col ul li a:hover {
+        text-decoration: underline;
+    }
+
+    .social-icons a {
+        display: inline-block;
+        margin: 5px;
+        color: black;
+        font-size: 20px;
+        text-decoration: none;
+    } 
+
+    .map iframe {
+        width: 100%;
+        height: 200px;
+        border: 0;
+    } 
+
+    .footer-bottom {
+        background-color: #c42021;
+        color: white;
+        text-align: center;
+        padding: 15px 10px;
+        font-size: 14px;
+    }
+
+    .footer-bottom a {
+        color: white;
+        margin: 0 10px;
+        text-decoration: none;
+    }
+
+    .footer-bottom a:hover {
+        text-decoration: underline;
+    }
+    </style>
+</head>
+<body>
+    <!-- Fixed Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo" style="margin-left: -35vh;">Academic and Education</div>
+            <ul class="nav-menu">
+                <div class="nav-itm"><li class="nav-item"><a href="acedemic.html">Home</a></li></div>
+
+            <div class="nav-itm">
+            <a href="#" style="text-decoration: none; color: white;">About Us ▼</a>
+            <div class="dropdown">
+                <a href="aboutcollege.html">About College</a> <br>
+                <a href="university.html">About University</a> <br>
+            </div>
+        </div>
+
+        <div class="nav-itm">
+            <a href="#" style="text-decoration: none; color: white;">Admission ▼</a>
+            <div class="dropdown">
+                <a href="admission.html">Admission Form</a> <br>
+                <a href="scholarship.html">Admission Scholarship</a> <br>
+            </div>
+        </div>
+
+                <div class="nav-itm"><li class="nav-item"><a href="computer_science.html">Courses</a></li></div>
+                <div class="nav-itm"><li class="nav-item"><a href="contact_us.html">Contact Us</a></li></div>
+                <div class="nav-itm"><li class="nav-item"><a href="admission.html">Apply Now</a></li></div>
+        </div>
+    </nav>
+
+    <div class="all">
+    <div id="img">
+        <img src="aboutcollege.jpg" alt="College Image" width="1513vh" height="465vh"> 
+    </div>
+    <div id="college"><h1>Privacy Policy</h1></div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="all1">
+    <div class="heading"> <span style="font-weight: bold;">This notice informs visitors to Vertex College websites about what information is collected when you access its webpages and how that information is used.</span><br><br><br> <span style="font-weight: bold;">Information Collected <br><br></span> <p>The College website automatically collects information when you access its websites through server logs, proxy logs and cookies. The information collected may include:</p></div>
+
+    <div class="ul">
+    <ul>
+        <li>Your server address;</li>
+        <li>The date and time of your visit;</li>
+        <li>The pages you accessed and documents downloaded</li>
+        <li>The previous site you visited;</li>
+        <li>The type of browser you used.</li>
+    </ul>
+    </div>
+
+    <div class="paragraph">
+        The College collects this information for statistical purposes, to administer its website and to deliver content specific to a user’s interests.  Information may also be used where required to investigate a breach of University policy or where required or permitted by law.
+    </div>
+
+    <div class="remarketing">
+        <h4>Remarketing</h4>
+        <p style="margin-top: 2vh;">Vertex College has an arrangement with Google Ads and Facebook Ads to market Vertex College, from Google and Facebook webpages, to users who have previously visited the College website. No personal information is shared by the College with Google Ads to facilitate this marketing. <br><br> You can opt out of this arrangement by visiting Google's and Facebook’s Ads Settings webpage and turning off the "Ads based on your interest" setting.</p>
+    </div>
+
+    <div class="securing_information">
+        <h4>Securing Information</h4>
+        <p style="margin-top: 2vh;">The College operates secure data networks protected by industry-standard firewall and password protection systems to ensure that information collected via the College website is secured against loss, misuse or alteration.  Your information is retained in accordance with document retention laws.</p>
+    </div>
+
+    <div class="disclosure">
+        <h4>Disclosure to Third Parties</h4>
+        <p style="margin-top: 2vh;">Personal information collected by the College from website users will not be disclosed to third parties unless you consent to that disclosure, for example, when providing registration details to conference sponsors or providing your personal information to businesses contracted to perform services for the College. <br><br> Personal information you provide through online forms (ie enrolment or recruitment) or IT systems (ie conference registration) will be covered by a separate privacy notice. <br><br> The College may be required by law to provide information it holds to a third party. The College will provide this information only upon receipt of appropriate documentation (e.g. a subpoena) or if it is reasonably satisfied that an exception or exemption applies under relevant privacy law. Information on when personal information may be disclosed can be found in section 2.5 of the Privacy Management Plan.</p>
+    </div>
+
+    <div class="forums">
+        <h4>Public Forums</h4>
+        <p style="margin-top: 2vh;">Some College websites have chat rooms, forums, message boards, and/or news groups available to its users. Information that is disclosed in these areas is considered public information and is not protected under privacy laws and the College has no control over its subsequent use or disclosure.</p>
+    </div>
+
+    <div class="further_information">
+        <h4>Access and further information</h4>
+        <p style="margin-top: 2vh;">If you would like more information on how the College complies with its obligations under the KTM Privacy and Personal Information Protection Act 1998 and the Health Records and Information Privacy Act 2002 or wish to access or amend information held about you, please refer to the College Privacy Management Plan or contact the Privacy Officer by emailing privacy@vertex.edu.np</p>
+    </div>
+
+    <div class="changes">
+        <h4>Changes to the Privacy Statement</h4>
+        <p style="margin-top: 2vh;">The College may, at any time and for any reason, review, revise and amend this statement as the College sees fit.</p>
+    </div>
+    </div>
+    
+    <!-- Footer Main -->
+    <section>
+    <div class="footer-main">
+        <div class="footer-col">
+            <h3>Main Navigation</h3>
+            <ul>
+                <li><a href="acedemic.html">Home</a></li>
+                <li><a href="aboutcollege.html">About College</a></li>
+                <li><a href="computer_science.html">Courses</a></li>
+                <li><a href="#">Notice & Event</a></li>
+                <li><a href="contact_us.html">Contact</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h3>Admission For</h3>
+            <ul>
+                <li><a href="admission.html">How To Apply</a></li>
+                <li><a href="#">Dates & Deadlines</a></li>
+                <li><a href="#">Students Activities</a></li>
+                <li><a href="#">Support & Guidance</a></li>
+                <li><a href="#">Schedule A Tour</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="admission.html">Apply Now</a></li>
+                <li><a href="#">Blog</a></li>
+                <li><a href="#">Teachers</a></li>
+                <li><a href="#">Alumni Club</a></li>
+                <li><a href="#">Career</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h3>Contact</h3>
+            <p>Tinkune, Kathmandu<br>
+            info@vertex.edu.np<br>
+            <strong>01-5919840, 9805560245</strong></p>
+            <div class="social-icons">
+                <a href="#">🔗</a>
+                <a href="#">📘</a>
+                <a href="#">📸</a>
+                <a href="#">▶️</a>
+            </div>
+        </div>
+
+        <div class="footer-col map">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d499.972216157001!2d85.3477923790162!3d27.68677276845951!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39eb198c45e4b4df%3A0x4e4e2d74eb2cba3c!2sM8PX%2BQ4H%2C%20Kathmandu%2044600!5e0!3m2!1sen!2snp!4v1755667614408!5m2!1sen!2snp" width="400" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+        </div>
+    </div>
+
+    <!-- Bottom Bar -->
+    <div class="footer-bottom">
+        © 2013 Vertex All rights reserved 
+        <br>
+        <a href="privacy_policy.html">Privacy Policy</a> | <a href="copyright.html">Copyright Statement</a>
+    </div>
+</footer>
+</section>
+
+</body>
+</html>

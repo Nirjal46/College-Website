@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arts</title>
+        <style>
+            * {
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 2100px;
+            margin: 0 auto;
+            padding-top: 80px;
+        }
+
+        body {
+            content: "";
+            background-size: cover;
+            background-attachment: fixed;
+        }
+
+        button {
+            background-color: #f0f0f0;
+            color: #2c8ce6;
+            border: 2px solid #ccc;
+            padding: 10px 20px;
+            margin: 5px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: all 0.3s ease;
+        }
+
+        button:hover {
+            background-color: #60a7f2;
+            color: white;
+            border-color: #60a7f2;
+            transform: translateY(-2px);
+        }
+
+        button:focus {
+            background-color: #033469;
+            color: white;
+            border-color: #033469;
+            outline: none;
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        .h2 {
+            border-bottom: 2px solid #e3f2ff;
+            padding-bottom: 5px;
+        }
+
+        .p {
+            max-width: 88%;
+            text-align: justify;
+            margin-left: 10vh;
+            padding: 15px;
+            border-radius: 5px;
+            margin-bottom: 20px;
+            font-size: 1.25rem;
+        }
+
+        #internship_1 {
+            padding-bottom: 5px;
+        }
+
+        .ol {
+            font-size: 1.25rem;
+        }
+
+        .all{
+        margin: 5px;
+        margin-top: 3vh;
+        background-color: rgba(178, 194, 207, 0.2); 
+        }
+
+                /* Fixed Navigation Bar */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background-color: rgb(179, 47, 47);
+            padding: 15px 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0px 20px;
+            margin-right: -1vh;
+        }
+
+        .logo {
+            color: white;
+            font-size: 18px;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+
+        .nav-item a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            padding: 10px 15px; 
+            border-radius: 5px;
+            transition: all 0.3s ease;
+        }
+
+        .nav-item a:hover {
+            background-color: rgba(255, 255, 255, 0.2);
+            transform: translateY(-2px);
+        }
+
+         /* Dropdown Content */
+    .nav-itm {
+        position: relative;
+        padding: 11px;
+    }
+
+    .nav-itm:hover .dropdown {
+        display: block;
+    }
+
+    .dropdown {
+        display: none;
+        position: absolute;
+        top: 40px;
+        left: 0;
+        background: rgba(179, 22, 22, 0.84);
+        box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+        border-radius: 4px;
+        text-decoration: none;
+    }
+
+    .dropdown a {
+        display: block;
+        padding: 15px 20px;
+        white-space: nowrap;
+        color: white;
+        text-decoration: none;
+    }
+
+    .dropdown a:hover {
+        background-color: #948181dd;
+        color: white;
+    }
+
+    .all_x{
+            padding-top: 80px;
+        }
+
+    #img{
+            padding: 0px;
+            margin-top: -85px;
+            margin-left: -8px;
+            margin-right: 0px;
+        }
+
+        #college{
+            display: inline-block;
+            background-color: rgb(166, 9, 9);
+            margin-top: -45px;
+            margin-left: 80px;
+            padding: 5px;
+            border:10px solid white;
+        }
+
+        /* Footer Main */
+    .footer-main {
+        margin-top: 30px;
+        display: flex;
+        justify-content: space-around;
+        flex-wrap: wrap;
+        padding: 30px 10px;
+        background-color: #fff;
+        border-top: 1px solid #ccc;
+    }
+
+    .footer-col {
+        flex: 1;
+        min-width: 200px;
+        margin: 10px;
+    }
+
+    .footer-col h3 {
+        margin-bottom: 10px;
+        font-size: 16px;
+    }
+
+    .footer-col ul {
+        list-style: none;
+        padding: 0;
+    }
+
+    .footer-col ul li {
+        margin-bottom: 8px;
+    }
+
+    .footer-col ul li a {
+        color: black;
+        text-decoration: none;
+    }
+
+    .footer-col ul li a:hover {
+        text-decoration: underline;
+    }
+
+    .social-icons a {
+        display: inline-block;
+        margin: 5px;
+        color: black;
+        font-size: 20px;
+        text-decoration: none;
+    } 
+
+    .map iframe {
+        width: 100%;
+        height: 200px;
+        border: 0;
+    } 
+
+    .footer-bottom {
+        background-color: #c42021;
+        color: white;
+        text-align: center;
+        padding: 15px 10px;
+        font-size: 14px;
+    }
+
+    .footer-bottom a {
+        color: white;
+        margin: 0 10px;
+        text-decoration: none;
+    }
+
+    .footer-bottom a:hover {
+        text-decoration: underline;
+    }
+    </style>
+</head>
+
+<body>
+        <!-- Fixed Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo" style="margin-left: -35vh;">Academic and Education</div>
+            <ul class="nav-menu">
+            <div class="nav-itm"><li class="nav-item"><a href="acedemic.html">Home</a></li></div>
+
+            <div class="nav-itm">
+            <a href="#" style="text-decoration: none; color: white;">About Us ▼</a>
+            <div class="dropdown">
+                <a href="aboutcollege.html">About College</a> <br>
+                <a href="university.html">About University</a> <br>
+            </div>
+        </div>
+
+        <div class="nav-itm">
+            <a href="#" style="text-decoration: none; color: white;">Admission ▼</a>
+            <div class="dropdown">
+                <a href="admission.html">Admission Form</a> <br>
+                <a href="scholarship.html">Admission Scholarship</a> <br>
+            </div>
+        </div>
+
+                <div class="nav-itm"><li class="nav-item"><a href="computer_science.html">Courses</a></li></div>
+                <div class="nav-itm"><li class="nav-item"><a href="contact_us.html">Contact Us</a></li></div>
+                <div class="nav-itm"><li class="nav-item"><a href="admission.html">Apply Now</a></li></div>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="all_x">
+    <div id="img">
+        <img src="aboutcollege.jpg" alt="College Image" width="1513vh" height="465vh"> 
+    </div>
+    <div id="college"><h1 style="color: aliceblue;">Arts</h1></div>
+    </div>
+
+    <div class="all">
+        <h1>Bachelor of Arts Course Structure</h1>
+        <section class="p">
+            <p style="margin-top: 5vh;">
+                A Bachelor of Arts degree is more than an education it’s a journey of discovery that sharpens your mind, broadens your perspective, and empowers you to shape the world through creativity and critical thinking. Whether your passion lies in literature, history, psychology, or the arts, this program will challenge you to explore diverse ideas, communicate with clarity, and think deeply about the human experience. You’ll engage with timeless questions, develop innovative solutions, and learn to navigate an ever changing global landscape. The skills you gain analysis, adaptability, and leadership are invaluable in careers ranging from education and law to media and public policy. This Bachelor degree doesn’t just prepare you for a job; it prepares you for a meaningful life of curiosity, purpose, and impact.
+                </p>
+        </section> <br><br>
+
+
+    <!--Year selector buttons-->
+    <div style="margin-left: 10vh;">
+        <button onclick="showYear(1)" autofocus>Year 1</button>
+        <button onclick="showYear(2)">Year 2</button>
+        <button onclick="showYear(3)">Year 3</button>
+    </div>
+    <br><br>
+
+    <!--Year 1 content-->
+    <div id="year1">
+        <section class="p">
+            <p>
+                You will develop essential skills for creative and critical thinkers, gaining foundational knowledge in cultural studies, communication theories, historical analysis, and artistic expression. Through courses in literature, social sciences, and visual/performing arts, you'll cultivate both analytical depth and imaginative problem-solving. The curriculum fosters research proficiency, persuasive writing, and collaborative project development while nurturing the intellectual curiosity and innovative thinking needed to interpret and shape human experiences across media, education, and cultural institutions.
+            </p>
+        </section>
+        <h2 class="h2" style="margin-left: 10vh; margin-top: 1vh;">Year 1: Foundational Studies</h2>
+        <h2 style="margin-left: 10vh; margin-top: 3vh;">Core Modules:</h2>
+            <div class="ol" style="margin-left: 10vh;">
+        <ol>
+            <li style="margin-top: 2vh;">Introduction to Humanities (Philosophy, History, Literature)</li>
+            <li style="margin-top: 2vh;">Academic Writing & Critical Thinking</li>
+            <li style="margin-top: 2vh;">World Civilizations & Cultures</li>
+            <li style="margin-top: 2vh;">Social Sciences (Psychology/Sociology/Political Science)</li>
+            <li style="margin-top: 2vh;">Digital Literacy & Research Methods</li>
+            <li style="margin-top: 2vh;">Language Studies (Choose 1: Foreign Language/Advanced English)</li>
+        </ol>
+    </div>
+    <h2 style="margin-left: 10vh; margin-top: 5vh;">Electives (Choose 2)</h2>
+    <div class="ol" style="margin-left: 10vh;">
+        <ul>         
+            <li style="margin-top: 2vh;">Creative Writing</li>
+            <li style="margin-top: 2vh;">Environmental Studies</li>
+            <li style="margin-top: 2vh;">Gender and Society</li>
+            <li style="margin-top: 2vh;">Visual Arts Fundamentals</li>
+        </ul>
+    </div>
+    </div>
+
+        
+    <!--Year 2 content-->
+        <div id="year2" style="display: none; margin-left: 10vh;">
+        <section class="p">
+            <p style="margin-left: -10vh;">
+                You will master a diverse array of critical and creative skills, developing expertise in theoretical frameworks, research methodologies, and strategic communication across disciplines like literature, history, and cultural studies. Through hands-on projects in writing, visual analysis, and qualitative research, you’ll refine your ability to interpret complex ideas, craft compelling narratives, and design innovative solutions to societal challenges. The program cultivates intellectual curiosity, independent thinking, and artistic expression equipping you with the adaptability to thrive in fields like education, media, public policy, or the arts, where creativity and human insight drive meaningful change.
+            </p>
+        </section>
+
+        <h2 class="h2" style="margin-top: 1vh;">Year 2: Discipline Exploration</h2>
+        <h2 style="margin-top: 3vh;">Core Modules:</h2>
+        <div class="ol">
+        <ol>
+            <li style="margin-top: 2vh;">Research Methodologies in Arts</li>
+            <li style="margin-top: 2vh;">Ethics & Modern Society</li>
+            <li style="margin-top: 2vh;">Literature/History/Political Science (Choose 1 major track)</li>
+            <li style="margin-top: 2vh;">Elective Pathway (Begin focus for minor/specialization)</li>
+        </ol> </div>
+        <h2 style="margin-top: 5vh;">Elective Pathways (Choose 3):</h2>
+        <h3 style="margin-top: 3vh;">A. Literature & Linguistics:</h3>
+        <div class="ol">
+            <ul>
+                <li style="margin-top: 2vh;">Postcolonial Literature</li>
+                <li style="margin-top: 2vh;">Linguistics & Phonetics</li>
+                <li style="margin-top: 2vh;">Comparative Literature</li>
+            </ul>
+        </div>
+        <h3 style="margin-top: 3vh;">B. Social Sciences:</h3>
+        <div class="ol">
+        <ul>
+            <li style="margin-top: 2vh;">International Relations</li>
+            <li style="margin-top: 2vh;">Cognitive Psychology</li>
+            <li style="margin-top: 2vh;">Urban Sociology</li>
+        </ul>
+        </div>
+        <h3 style="margin-top: 3vh;">C. Creative Arts:</h3>
+        <div class="ol">
+            <ul>
+                <li style="margin-top: 2vh;">Film Studies</li>
+                <li style="margin-top: 2vh;">Theatre & Performance</li>
+                <li style="margin-top: 2vh;">Digital Media Production</li>
+            </ul>
+        </div>
+        <h2 style="margin-top: 5vh;">Open Electives (Choose 1)</h2>
+        <div class="ol">
+            <ul>
+                <li style="margin-top: 2vh;">Data Visualization for Humanities</li>
+                <li style="margin-top: 2vh;">Public Speaking & Debate</li>
+                <li style="margin-top: 2vh;">Cultural Anthropology</li>
+            </ul>
+        </div></div>
+
+    <!-- Year 3 Content -->
+    <div id="year3" style="display: none; margin-left: 10vh;">
+        <section class="p">
+            <p style="margin-left: -10vh;">
+                Building on your foundational studies, you will expand your expertise across diverse artistic and intellectual disciplines while refining your creative and professional skills. You’ll deepen your critical analysis, research methodologies, and expressive techniques in areas like cultural studies, visual arts, or media production. Your capstone project will challenge you to develop an original work whether a research thesis, creative portfolio, or community based initiative that synthesizes theoretical knowledge with innovative practice. Through this process, you’ll demonstrate advanced critical thinking, problem-solving, and communication abilities, culminating in a professional portfolio that showcases your unique perspective and readiness to make meaningful contributions to the cultural landscape.
+            </p>
+        </section>
+
+        <h2 class="h2" style="margin-top: 1vh;">Year 3: Specialization & Capstone</h2>
+        <h2 style="margin-top: 3vh;">Coare Modules:</h2>
+        <div class="ol">
+        <ol>
+            <li style="margin-top: 2vh;">Dissertation/Independent Research Project</li>
+            <li style="margin-top: 2vh;">Internship (Community/Arts Organization)</li>
+            <li style="margin-top: 2vh;">Professional Development (Career Readiness)</li>
+        </ol></div>
+        <h2 style="margin-top: 5vh;">Advanced Electives (Choose 4)</h2>
+        <div class="ol">
+        <ul>
+            <li style="margin-top: 2vh;">AI & Society</li>
+            <li style="margin-top: 2vh;">Contemporary Global Issues</li>
+            <li style="margin-top: 2vh;">Creative Nonfiction Writing</li>
+            <li style="margin-top: 2vh;">Museum Studies</li>
+            <li style="margin-top: 2vh;">Media Law & Ethics</li>
+            <li style="margin-top: 2vh;">Translation Studies</li>
+            <li style="margin-top: 2vh;">Music and Culture</li>
+        </ul> </div>
+    </div>
+    </div>
+
+    <!-- Credit Points -->
+    <div class="credit" style="margin-top: 7vh; max-width: 88%; margin-left: 38vh; display: flex; gap: 22vh;">
+        <div class="duration">
+            <h2>🕜 Duration</h2>
+            <p style="margin-top: 2vh; color: rgb(224, 28, 28);">3 Years (6 Samesters)</p>
+        </div>
+        <div class="credit_point">
+            <h2>📆 Credit Hour</h2>
+            <p style="margin-top: 2vh; color: rgb(204, 28, 28);">123</p>
+        </div>
+        <div class="timing">
+            <h2>⏰ College Timing</h2>
+            <p style="margin-top: 2vh;"><span style="color: rgb(202, 31, 31);">7:00 a.m. to 11:30 a.m.-</span> Lecture Hour</p>
+        </div>
+    </div>
+
+    <!-- Career Outcome -->
+    <div class="career" style="max-width: 88%; margin-left: 10vh; margin-top: 7vh;">
+        <h1 style="margin-left: -83%;">Career Options</h1>
+        <p style="margin-top: 3vh; font-size: 19px;">There are many career options within the Arts field and in industries that rely on creativity, communication, and critical thinking for their success. Careers in the arts are expected to continue growing, offering opportunities that combine passion with professional development. Graduates can pursue diverse roles in media, education, design, writing, performing arts, cultural organizations, and creative industries. These careers often provide above-average job satisfaction, strong prospects for advancement, and the flexibility to work across various sectors, making Arts graduates highly valued in today’s dynamic world.</p>
+
+        <div class="career_list">
+            <ul style="list-style: none; margin-top: 3vh;">
+                <li style="margin-top: 2vh; font-size: 19px;">✅Writer / Author</li>
+                <li style="margin-top: 2vh; font-size: 19px;">✅Editor / Publisher</li>
+                <li style="margin-top: 2vh; font-size: 19px;">✅Public Relations Officer</li>
+                <li style="margin-top: 2vh; font-size: 19px;">✅Social Worker</li>
+                <li style="margin-top: 2vh; font-size: 19px;">✅Human Resource Specialist</li>
+                <li style="margin-top: 2vh; font-size: 19px;">✅Cultural Program Coordinator</li>
+                <li style="margin-top: 2vh; font-size: 19px;">✅Teacher / Educator</li>
+                <li style="margin-top: 2vh; font-size: 19px;">✅Marketing / Communications Specialist</li>
+                <li style="margin-top: 2vh; font-size: 19px;">✅Policy Analyst</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Footer Main -->
+    <section>
+    <div class="footer-main">
+        <div class="footer-col">
+            <h3>Main Navigation</h3>
+            <ul>
+                <li><a href="acedemic.html">Home</a></li>
+                <li><a href="aboutcollege.html">About College</a></li>
+                <li><a href="computer_science.html">Courses</a></li>
+                <li><a href="#">Notice & Event</a></li>
+                <li><a href="contact_us.html">Contact</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h3>Admission For</h3>
+            <ul>
+                <li><a href="admission.html">How To Apply</a></li>
+                <li><a href="#">Dates & Deadlines</a></li>
+                <li><a href="#">Students Activities</a></li>
+                <li><a href="#">Support & Guidance</a></li>
+                <li><a href="#">Schedule A Tour</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="admission.html">Apply Now</a></li>
+                <li><a href="#">Blog</a></li>
+                <li><a href="#">Teachers</a></li>
+                <li><a href="#">Alumni Club</a></li>
+                <li><a href="#">Career</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h3>Contact</h3>
+            <p>Tinkune, Kathmandu<br>
+            info@vertex.edu.np<br>
+            <strong>01-5919840, 9805560245</strong></p>
+            <div class="social-icons">
+                <a href="#">🔗</a>
+                <a href="#">📘</a>
+                <a href="#">📸</a>
+                <a href="#">▶️</a>
+            </div>
+        </div>
+
+        <div class="footer-col map">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d499.972216157001!2d85.3477923790162!3d27.68677276845951!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39eb198c45e4b4df%3A0x4e4e2d74eb2cba3c!2sM8PX%2BQ4H%2C%20Kathmandu%2044600!5e0!3m2!1sen!2snp!4v1755667614408!5m2!1sen!2snp" width="400" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+        </div>
+    </div>
+
+    <!-- Bottom Bar -->
+    <div class="footer-bottom">
+        © 2013 Vertex All rights reserved 
+        <br>
+        <a href="privacy_policy.html">Privacy Policy</a> | <a href="copyright.html">Copyright Statement</a>
+    </div>
+</footer>
+</section>
+
+        <script>
+        // Shows selected year content
+        const showYear = (yearNumber) => {
+            // Hide all year contents
+            document.getElementById("year1").style.display = "none";
+            document.getElementById("year2").style.display = "none";
+            document.getElementById("year3").style.display = "none";
+
+            // Show selected year content
+            document.getElementById("year" + yearNumber).style.display = "block";
+        };
+    </script>
+
+
+</body>
+</html>
